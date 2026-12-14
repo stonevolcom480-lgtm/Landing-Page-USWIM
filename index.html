@@ -1,0 +1,1900 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>USWIM — Universitas Satya Wiyata Mandala | Gerbang Iman &amp; Ilmu</title>
+  <meta name="description" content="Portal resmi Universitas Satya Wiyata Mandala (USWIM) Nabire, Papua Tengah. 5 Fakultas, Program Studi S1, dan Pendaftaran Mahasiswa Baru online." />
+  <meta name="theme-color" content="#657872" />
+  <link rel="manifest" id="uswim-manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22USWIM%20%E2%80%94%20Universitas%20Satya%20Wiyata%20Mandala%22%2C%22short_name%22%3A%22USWIM%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23F7F4EC%22%2C%22theme_color%22%3A%22%23657872%22%7D" />
+</head>
+<body>
+<!-- ================================================================
+     MULAI SALIN KE WIDGET HTML/JAVASCRIPT BLOGGER (dari baris ini)
+     ================================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navDark: '#1E1E1E', cream: '#F7F4EC', sand: '#EFEAE0', sage: '#657872', sageDark: '#4F615B',
+          barDark: '#252A28', gold: '#F2C92E', terracotta: '#C86D51', ink: '#242926', bodyText: '#555B58'
+        },
+        fontFamily: {
+          serif: ['Playfair Display', 'Georgia', 'serif'],
+          sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  };
+</script>
+
+<style>
+  /* ===== ROOT LAYAR PENUH (menutupi tampilan bawaan Blogger tanpa edit XML) ===== */
+  #uswim-root { position: fixed; inset: 0; z-index: 999999; overflow-y: auto; overflow-x: hidden; background: #F7F4EC; color: #555B58; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+  #uswim-root [hidden] { display: none !important; }
+  #uswim-root .font-serif { font-family: 'Playfair Display', Georgia, serif; }
+
+  /* ===== NAVBAR ===== */
+  .site-navbar { background: #1E1E1E; transition: box-shadow .3s ease; }
+  .site-navbar.is-scrolled { box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .nav-link { position: relative; color: #F2C92E; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding-bottom: 4px; transition: color .25s; }
+  .nav-link::after { content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 2px; background: #F2C92E; transition: width .3s cubic-bezier(.22,1,.36,1); }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  .nav-link.active { color: #fff; }
+  .m-link { display: block; padding: .5rem .75rem; border-radius: 6px; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #F2C92E; }
+  .m-link.active { color: #fff; background: rgba(255,255,255,.1); }
+
+  /* ===== HERO & BANNER ===== */
+  .hero-ambient { position: relative; overflow: hidden; background: #F7F4EC; }
+  .hero-ambient-bg { position: absolute; inset: 0; background-size: cover; background-position: left center; opacity: .28; filter: blur(2px); transform: scale(1.03); pointer-events: none; }
+  .hero-ambient-overlay { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(247,244,236,.5) 0%, rgba(247,244,236,.88) 28%, rgba(247,244,236,.96) 58%, #F7F4EC 100%); }
+  .subpage-hero { position: relative; min-height: 310px; display: flex; align-items: center; justify-content: center; background-size: cover; background-position: center; overflow: hidden; }
+  @media (min-width: 768px) { .subpage-hero { min-height: 360px; } }
+  .subpage-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(24,28,26,.62), rgba(24,28,26,.52) 55%, rgba(24,28,26,.68)); }
+
+  /* ===== WAVE DIVIDER ===== */
+  .wave-divider { display: block; width: 100%; line-height: 0; overflow: hidden; pointer-events: none; margin-bottom: -1px; }
+  .wave-divider svg { display: block; width: calc(100% + 2px); margin-left: -1px; height: 52px; }
+  @media (min-width: 768px) { .wave-divider svg { height: 76px; } }
+
+  /* ===== TOMBOL ===== */
+  .btn-gold, .btn-outline, .btn-sage { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .75rem 1.5rem; border-radius: 6px; transition: all .25s ease; cursor: pointer; }
+  .btn-gold { background: #F2C92E; color: #1E1E1E; }
+  .btn-gold:hover { background: #E0B61F; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(242,201,46,.35); }
+  .btn-outline { background: transparent; color: #242926; border: 1.5px solid #D6D0C4; font-weight: 600; }
+  .btn-outline:hover { border-color: #657872; background: rgba(101,120,114,.08); }
+  .btn-sage { background: #657872; color: #fff; }
+  .btn-sage:hover { background: #4F615B; }
+  .btn-gold:disabled, .btn-sage:disabled, .btn-outline:disabled { opacity: .6; cursor: not-allowed; transform: none; }
+  .btn-mini { display: inline-flex; align-items: center; gap: .4rem; font-size: .75rem; font-weight: 600; padding: .45rem .8rem; border-radius: 10px; background: rgba(101,120,114,.1); color: #4F615B; transition: background .2s; cursor: pointer; }
+  .btn-mini:hover { background: rgba(101,120,114,.2); }
+  .btn-mini.danger { background: rgba(220,38,38,.08); color: #B91C1C; }
+  .btn-mini.danger:hover { background: rgba(220,38,38,.16); }
+
+  /* ===== EFEK GAMBAR & TESTIMONI ===== */
+  .img-zoom { overflow: hidden; }
+  .img-zoom img { transition: transform .6s cubic-bezier(.22,1,.36,1); }
+  .img-zoom:hover img { transform: scale(1.05); }
+  .testimonial-section { position: relative; background-size: cover; background-position: center; }
+  .testimonial-section::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24,30,28,.86), rgba(24,30,28,.72) 50%, rgba(24,30,28,.58)); }
+
+  /* ===== INPUT ===== */
+  .sage-input { width: 100%; background: #657872; color: #fff; border: 1.5px solid transparent; border-radius: 6px; padding: .75rem 1rem; font-size: .875rem; outline: none; transition: all .25s; }
+  .sage-input::placeholder { color: rgba(243,245,244,.72); }
+  .sage-input:focus { border-color: #F2C92E; background: #5B6E68; box-shadow: 0 0 0 3px rgba(242,201,46,.18); }
+  .sage-input option { background: #3E4D48; color: #fff; }
+  .form-label { display: block; font-size: .75rem; font-weight: 600; color: #242926; margin-bottom: .375rem; }
+  .glass-input { width: 100%; background: rgba(255,255,255,.75); border: 1px solid rgba(36,41,38,.12); border-radius: 12px; padding: .7rem .9rem; font-size: .875rem; color: #242926; outline: none; transition: all .2s; }
+  .glass-input:focus { border-color: #657872; background: #fff; box-shadow: 0 0 0 3px rgba(101,120,114,.15); }
+  .glass-input:disabled { background: rgba(239,234,224,.6); color: #8A8F8C; }
+
+  /* ===== SCROLL REVEAL ===== */
+  .reveal { opacity: 0; transition: opacity .75s cubic-bezier(.22,1,.36,1), transform .75s cubic-bezier(.22,1,.36,1); }
+  .reveal-up { transform: translateY(28px); } .reveal-left { transform: translateX(-36px); } .reveal-right { transform: translateX(36px); } .reveal-scale { transform: scale(.96); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  .delay-100 { transition-delay: 100ms; } .delay-200 { transition-delay: 200ms; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1 !important; transform: none !important; transition: none !important; } }
+
+  /* ===== FLOATING WHATSAPP ===== */
+  .floating-wa { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 45; display: inline-flex; align-items: center; gap: .6rem; }
+  .floating-wa-pill { background: #fff; color: #242926; font-size: .78rem; font-weight: 600; padding: .5rem .9rem; border-radius: 9999px; box-shadow: 0 6px 20px rgba(0,0,0,.14); }
+  .floating-wa-circle { width: 48px; height: 48px; border-radius: 9999px; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 22px rgba(37,211,102,.42); transition: transform .25s; }
+  .floating-wa:hover .floating-wa-circle { transform: scale(1.08); }
+
+  /* ===== FILTER TAB ===== */
+  .filter-tab { padding: .45rem 1rem; border-radius: 9999px; font-size: .78rem; font-weight: 600; color: rgba(255,255,255,.85); background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); transition: all .25s; cursor: pointer; }
+  .filter-tab:hover { background: rgba(255,255,255,.22); color: #fff; }
+  .filter-tab.active { background: #F2C92E; color: #1E1E1E; border-color: #F2C92E; }
+
+  /* ===== MODAL & TOAST ===== */
+  .uswim-modal { position: fixed; inset: 0; z-index: 80; display: none; align-items: center; justify-content: center; padding: 1rem; background: rgba(20,24,22,.62); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+  .uswim-modal.is-open { display: flex; }
+  .modal-card { width: 100%; max-height: 90vh; overflow-y: auto; background: #FBF9F4; border-radius: 20px; box-shadow: 0 25px 60px rgba(0,0,0,.3); border: 1px solid #E5DEC9; }
+  #toast-box { position: fixed; top: 1rem; left: 50%; transform: translateX(-50%); z-index: 90; display: flex; flex-direction: column; gap: .5rem; width: min(92vw, 420px); pointer-events: none; }
+  .toast { padding: .8rem 1rem; border-radius: 14px; font-size: .85rem; font-weight: 600; color: #fff; background: rgba(79,97,91,.95); box-shadow: 0 10px 30px rgba(0,0,0,.18); backdrop-filter: blur(8px); transition: all .3s; }
+  .toast-err { background: rgba(185,28,28,.95); }
+  .toast.hide { opacity: 0; transform: translateY(-8px); }
+
+  /* ===== GLASSMORPHISM DASHBOARD (Admin & Portal Pendaftar) ===== */
+  .glass-bg { min-height: 100%; background: radial-gradient(circle at 8% 0%, rgba(101,120,114,.16), transparent 42%), radial-gradient(circle at 92% 8%, rgba(242,201,46,.16), transparent 36%), radial-gradient(circle at 50% 100%, rgba(200,109,81,.10), transparent 42%), #FFFFFF; }
+  .glass { background: rgba(255,255,255,.62); backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); border: 1px solid rgba(255,255,255,.75); box-shadow: 0 8px 32px rgba(36,41,38,.08); }
+  .glass-card { background: rgba(255,255,255,.7); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(36,41,38,.06); border-radius: 20px; box-shadow: 0 6px 24px rgba(36,41,38,.06); }
+  .dash-sidebar { display: none; }
+  .dash-main { padding: 16px; }
+  .dash-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 14px 20px; border-radius: 20px; margin-bottom: 20px; position: sticky; top: 12px; z-index: 15; }
+  .dash-bottom { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 30; display: flex; gap: 4px; padding: 8px; border-radius: 22px; overflow-x: auto; scrollbar-width: none; }
+  .dash-bottom::-webkit-scrollbar { display: none; }
+  .bottom-link { flex: 1 0 auto; min-width: 68px; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; border-radius: 14px; font-size: 10.5px; font-weight: 600; color: #555B58; transition: all .2s; }
+  .bottom-link.active { background: #657872; color: #fff; box-shadow: 0 6px 16px rgba(101,120,114,.35); }
+  .side-link { display: flex; align-items: center; gap: .75rem; padding: .7rem .9rem; border-radius: 14px; font-size: .85rem; font-weight: 600; color: #555B58; transition: all .2s; }
+  .side-link:hover { background: rgba(101,120,114,.1); color: #242926; }
+  .side-link.active { background: #657872; color: #fff; box-shadow: 0 8px 20px rgba(101,120,114,.3); }
+  .icon-btn { width: 38px; height: 38px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; background: rgba(101,120,114,.1); color: #4F615B; }
+  @media (max-width: 1023px) { .dash-main { padding-bottom: 112px; } }
+  @media (min-width: 1024px) {
+    .dash-sidebar { display: flex; flex-direction: column; position: fixed; top: 16px; bottom: 16px; left: 16px; width: 256px; padding: 22px 18px; border-radius: 26px; z-index: 20; overflow-y: auto; }
+    .dash-main { margin-left: 288px; padding: 16px 24px 32px 0; }
+    .dash-bottom { display: none; }
+  }
+  .data-table { width: 100%; border-collapse: collapse; font-size: .84rem; }
+  .data-table th { text-align: left; font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: #8A8F8C; font-weight: 700; padding: .85rem 1rem; border-bottom: 1px solid rgba(36,41,38,.08); white-space: nowrap; }
+  .data-table td { padding: .85rem 1rem; border-bottom: 1px solid rgba(36,41,38,.05); color: #242926; vertical-align: middle; }
+  .data-table tr:hover td { background: rgba(101,120,114,.04); }
+  .badge { display: inline-flex; align-items: center; padding: .25rem .65rem; border-radius: 9999px; font-size: .7rem; font-weight: 700; white-space: nowrap; }
+  .preview-badge { position: fixed; left: 16px; bottom: 16px; z-index: 70; display: flex; align-items: center; gap: .5rem; padding: .5rem .85rem; border-radius: 9999px; font-size: .72rem; font-weight: 700; color: #7C2D12; background: rgba(254,243,199,.92); border: 1px solid rgba(217,119,6,.35); box-shadow: 0 6px 20px rgba(0,0,0,.12); backdrop-filter: blur(8px); }
+  @media (max-width: 1023px) { .preview-badge { bottom: 96px; } }
+</style>
+
+<div id="uswim-root">
+
+  <!-- ============================================================
+       VIEW 1: WEBSITE PUBLIK
+       ============================================================ -->
+  <div id="view-public" class="app-view">
+    <header class="site-navbar sticky top-0 z-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between">
+        <a href="#/beranda" class="flex items-center gap-3 group">
+          <span class="w-10 h-10 rounded-full bg-white p-0.5 flex items-center justify-center shadow-sm shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <img data-media="logo-uswim.png" alt="Logo USWIM" class="w-full h-full object-contain rounded-full" />
+          </span>
+          <div class="leading-tight">
+            <span class="block text-white font-bold text-lg tracking-wider">USWIM<span class="text-gold">.</span></span>
+            <span class="block text-[10px] text-white/70 tracking-[0.14em] uppercase">Nabire · Papua Tengah</span>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navigasi Utama">
+          <a href="#/beranda" data-nav="beranda" class="nav-link">Beranda</a>
+          <a href="#/tentang" data-nav="tentang" class="nav-link">Tentang</a>
+          <a href="#/fakultas" data-nav="fakultas" class="nav-link">Fakultas</a>
+          <a href="#/fasilitas" data-nav="fasilitas" class="nav-link">Fasilitas</a>
+          <a href="#/kontak" data-nav="kontak" class="nav-link">Kontak</a>
+          <a href="#/login" class="text-xs font-semibold uppercase tracking-wider text-white/85 hover:text-white border border-white/25 rounded-md px-3.5 py-2 transition">Masuk</a>
+          <a href="#/daftar" data-nav="daftar" class="btn-gold !py-2 !px-4">Daftar PMB</a>
+        </nav>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden text-gold p-2 rounded-md hover:bg-white/10 transition" aria-label="Buka menu navigasi">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden lg:hidden bg-[#181818] border-t border-white/10 px-4 pt-3 pb-5 space-y-1.5">
+        <a href="#/beranda" data-nav="beranda" class="m-link">Beranda</a>
+        <a href="#/tentang" data-nav="tentang" class="m-link">Tentang USWIM</a>
+        <a href="#/fakultas" data-nav="fakultas" class="m-link">Fakultas &amp; Prodi</a>
+        <a href="#/fasilitas" data-nav="fasilitas" class="m-link">Kampus &amp; Fasilitas</a>
+        <a href="#/kontak" data-nav="kontak" class="m-link">Kontak</a>
+        <div class="grid grid-cols-2 gap-3 pt-3">
+          <a href="#/login" class="btn-outline !text-white !border-white/30">Masuk</a>
+          <a href="#/daftar" class="btn-gold">Daftar PMB</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ======================= HALAMAN: BERANDA ======================= -->
+      <div data-page="beranda">
+        <section class="hero-ambient pt-12 pb-16 lg:pt-20 lg:pb-24">
+          <div class="hero-ambient-bg" data-media-bg="gedung-rektorat.jpg"></div>
+          <div class="hero-ambient-overlay"></div>
+          <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div class="lg:col-span-6 reveal reveal-left">
+                <p class="text-terracotta text-sm font-semibold tracking-wide mb-3">Gerbang Iman &amp; Ilmu · Nabire, Papua Tengah</p>
+                <h1 class="font-serif text-ink text-4xl sm:text-5xl font-bold leading-[1.14] mb-5">Mencetak Generasi Unggul &amp; Berkarakter di Tanah Papua</h1>
+                <p class="text-bodyText text-sm sm:text-[15px] leading-relaxed mb-7 max-w-xl">
+                  Di Universitas Satya Wiyata Mandala (USWIM), kami memadukan pendidikan tinggi berkualitas, riset terapan, dan kearifan lokal Papua untuk melahirkan lulusan yang kompetitif. Pendaftaran Mahasiswa Baru dibuka <strong class="text-ink" data-set="periode_pmb">-</strong>.
+                </p>
+                <div class="flex flex-wrap items-center gap-3.5">
+                  <a href="#/fakultas" class="btn-outline">Lihat Fakultas</a>
+                  <a href="#/daftar" class="btn-gold">Daftar PMB Online</a>
+                </div>
+              </div>
+              <div class="lg:col-span-6 reveal reveal-right delay-100">
+                <div class="rounded-2xl overflow-hidden shadow-xl bg-white p-1.5 sm:p-2">
+                  <div class="img-zoom rounded-xl overflow-hidden aspect-[16/11]">
+                    <img data-media="gerbang-uswim.jpg" alt="Gerbang Iman dan Ilmu Universitas Satya Wiyata Mandala" class="w-full h-full object-cover" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="wave-divider bg-cream"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#EFEAE0" d="M0,48 C120,86 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,14 1440,48 L1440,90 L0,90 Z"/></svg></div>
+
+        <section class="bg-sand py-14 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal reveal-up">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Universitas Satya Wiyata Mandala</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold">Pilar Keunggulan</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <article class="text-center reveal reveal-up">
+                <div class="img-zoom rounded-xl overflow-hidden shadow-sm mb-5 aspect-[16/10] bg-white"><img data-media="kuliah-teknologi.jpg" alt="Pembelajaran berbasis teknologi" class="w-full h-full object-cover" /></div>
+                <h3 class="font-serif text-terracotta text-xl font-bold mb-2.5">Pendidikan Terakreditasi</h3>
+                <p class="text-sm leading-relaxed px-2">Menyelenggarakan 5 Fakultas dan Program Studi S1 dengan pendekatan pengajaran aplikatif, relevan, dan berlandaskan nilai keimanan.</p>
+              </article>
+              <article class="text-center reveal reveal-up delay-100">
+                <div class="img-zoom rounded-xl overflow-hidden shadow-sm mb-5 aspect-[16/10] bg-white"><img data-media="praktikum-pertanian.jpg" alt="Riset dan praktikum lapangan" class="w-full h-full object-cover" /></div>
+                <h3 class="font-serif text-terracotta text-xl font-bold mb-2.5">Riset &amp; Kearifan Lokal</h3>
+                <p class="text-sm leading-relaxed px-2">Mendorong inovasi riset pertanian, kelautan, rekayasa, pendidikan, dan tata kelola publik yang menjawab potensi pembangunan Papua Tengah.</p>
+              </article>
+              <article class="text-center reveal reveal-up delay-200">
+                <div class="img-zoom rounded-xl overflow-hidden shadow-sm mb-5 aspect-[16/10] bg-white"><img data-media="diskusi-fisip-fkip.jpg" alt="Kolaborasi mahasiswa" class="w-full h-full object-cover" /></div>
+                <h3 class="font-serif text-terracotta text-xl font-bold mb-2.5">Beasiswa &amp; Karier</h3>
+                <p class="text-sm leading-relaxed px-2">Dukungan beasiswa KIP-Kuliah serta kerja sama pemerintah daerah dan industri untuk menyiapkan lulusan berdaya saing tinggi.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <div class="wave-divider bg-sand"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F7F4EC" d="M0,44 C140,86 260,8 400,46 C540,84 660,12 800,48 C940,84 1060,8 1200,46 C1320,78 1390,26 1440,42 L1440,90 L0,90 Z"/></svg></div>
+
+        <section class="bg-cream py-14 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal reveal-up">
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-3">Program &amp; Layanan Unggulan</h2>
+              <p class="text-sm sm:text-[15px] leading-relaxed">Pilih bidang keilmuan sesuai minat masa depan Anda dan manfaatkan kemudahan pendaftaran mahasiswa baru secara online.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 rounded-2xl overflow-hidden shadow-md border border-[#E6DFD1]">
+              <div class="bg-[#FBF9F4] p-7 sm:p-10 lg:p-12 reveal reveal-left">
+                <div class="flex items-center justify-between mb-8">
+                  <h3 class="font-serif text-ink text-2xl sm:text-3xl font-bold">Fakultas Pilihan</h3>
+                  <a href="#/fakultas" class="text-xs font-semibold uppercase tracking-wider text-terracotta hover:underline">Semua Prodi &rarr;</a>
+                </div>
+                <div class="space-y-6">
+                  <div class="flex items-start gap-4 sm:gap-5 group">
+                    <div class="img-zoom w-24 h-24 sm:w-28 rounded-xl overflow-hidden shrink-0 shadow-sm"><img data-media="kuliah-teknologi.jpg" alt="" class="w-full h-full object-cover" /></div>
+                    <div><h4 class="font-serif text-ink text-lg font-bold mb-1 group-hover:text-terracotta transition">Teknologi &amp; Rekayasa</h4><p class="text-xs sm:text-sm leading-relaxed">Teknik Informatika dan Teknik Industri yang fokus pada transformasi digital serta sistem industri modern.</p></div>
+                  </div>
+                  <div class="flex items-start gap-4 sm:gap-5 group">
+                    <div class="img-zoom w-24 h-24 sm:w-28 rounded-xl overflow-hidden shrink-0 shadow-sm"><img data-media="praktikum-pertanian.jpg" alt="" class="w-full h-full object-cover" /></div>
+                    <div><h4 class="font-serif text-ink text-lg font-bold mb-1 group-hover:text-terracotta transition">Pertanian &amp; Peternakan</h4><p class="text-xs sm:text-sm leading-relaxed">Agribisnis, Agroteknologi, dan Peternakan untuk mencetak pionir ketahanan pangan berkelanjutan.</p></div>
+                  </div>
+                  <div class="flex items-start gap-4 sm:gap-5 group">
+                    <div class="img-zoom w-24 h-24 sm:w-28 rounded-xl overflow-hidden shrink-0 shadow-sm"><img data-media="praktikum-perikanan.jpg" alt="" class="w-full h-full object-cover" /></div>
+                    <div><h4 class="font-serif text-ink text-lg font-bold mb-1 group-hover:text-terracotta transition">Perikanan &amp; Kelautan</h4><p class="text-xs sm:text-sm leading-relaxed">Budidaya Perairan dan Manajemen Sumber Daya Perairan untuk potensi pesisir Teluk Cenderawasih.</p></div>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-sage text-white p-7 sm:p-10 lg:p-12 reveal reveal-right delay-100">
+                <div class="flex items-center justify-between mb-8">
+                  <h3 class="font-serif text-white text-2xl sm:text-3xl font-bold">Admisi &amp; PMB</h3>
+                  <a href="#/daftar" class="text-xs font-semibold uppercase tracking-wider text-gold hover:underline">Daftar &rarr;</a>
+                </div>
+                <div class="space-y-6">
+                  <div class="flex items-start gap-4 sm:gap-5 group">
+                    <div class="img-zoom w-24 h-24 sm:w-28 rounded-xl overflow-hidden shrink-0 shadow-sm"><img data-media="gerbang-uswim.jpg" alt="" class="w-full h-full object-cover" /></div>
+                    <div><h4 class="font-serif text-lg font-bold mb-1 group-hover:text-gold transition">Pendaftaran Online</h4><p class="text-xs sm:text-sm leading-relaxed text-white/85">Periode <span data-set="periode_pmb">-</span>. Pengumuman hasil tes: <span data-set="tgl_pengumuman">-</span>.</p></div>
+                  </div>
+                  <div class="flex items-start gap-4 sm:gap-5 group">
+                    <div class="img-zoom w-24 h-24 sm:w-28 rounded-xl overflow-hidden shrink-0 shadow-sm"><img data-media="diskusi-fisip-fkip.jpg" alt="" class="w-full h-full object-cover" /></div>
+                    <div><h4 class="font-serif text-lg font-bold mb-1 group-hover:text-gold transition">FISIP, FKIP &amp; Beasiswa</h4><p class="text-xs sm:text-sm leading-relaxed text-white/85">Ilmu Pemerintahan, Administrasi, Pendidikan Matematika &amp; Bahasa Inggris, serta jalur KIP-Kuliah.</p></div>
+                  </div>
+                  <div class="flex items-start gap-4 sm:gap-5 group">
+                    <div class="img-zoom w-24 h-24 sm:w-28 rounded-xl overflow-hidden shrink-0 shadow-sm"><img data-media="gedung-rektorat.jpg" alt="" class="w-full h-full object-cover" /></div>
+                    <div><h4 class="font-serif text-lg font-bold mb-1 group-hover:text-gold transition">Portal Pendaftar</h4><p class="text-xs sm:text-sm leading-relaxed text-white/85">Pantau status verifikasi dan hasil seleksi Anda kapan saja melalui Portal Pendaftar USWIM.</p></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="section-testimoni" class="testimonial-section pt-20 pb-28 lg:pt-24 lg:pb-32" data-media-bg="wisuda-backdrop.jpg">
+          <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div class="lg:col-span-5 reveal reveal-left">
+                <p class="text-[#E88D6D] text-sm font-semibold tracking-wide mb-2">Kata Alumni &amp; Mahasiswa</p>
+                <h2 class="font-serif text-white text-3xl sm:text-4xl font-bold leading-tight mb-4">Tumbuh &amp; Berkarya Dengan Semangat Pengabdian</h2>
+                <p class="text-white/85 text-sm sm:text-[15px] leading-relaxed">Kisah nyata para mahasiswa dan alumni USWIM tentang bimbingan dosen, suasana kekeluargaan kampus, dan kesiapan berkontribusi bagi Papua Tengah.</p>
+              </div>
+              <div id="testimoni-list" class="lg:col-span-7 space-y-5"></div>
+            </div>
+          </div>
+          <div class="wave-divider absolute bottom-0 left-0 right-0 z-10"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F7F4EC" d="M0,46 C120,88 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,12 1440,48 L1440,90 L0,90 Z"/></svg></div>
+        </section>
+
+        <section class="bg-cream py-16 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal reveal-up">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Kabar Kampus</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold">Berita &amp; Agenda USWIM</h2>
+            </div>
+            <div id="berita-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7"></div>
+            <div id="berita-more" class="text-center mt-10"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================= HALAMAN: TENTANG ======================= -->
+      <div data-page="tentang" hidden>
+        <section class="subpage-hero" data-media-bg="gedung-rektorat.jpg">
+          <div class="relative z-10 max-w-3xl mx-auto px-4 text-center pb-10">
+            <h1 class="font-serif text-white text-4xl sm:text-5xl font-bold mb-3">Tentang USWIM</h1>
+            <p class="text-white/90 text-sm sm:text-[15px] leading-relaxed">Mengenal perjalanan, visi keilmuan, dan pengabdian Universitas Satya Wiyata Mandala sebagai Gerbang Iman &amp; Ilmu di Nabire, Papua Tengah.</p>
+          </div>
+          <div class="wave-divider absolute bottom-0 left-0 right-0 z-10"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F7F4EC" d="M0,48 C120,86 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,14 1440,48 L1440,90 L0,90 Z"/></svg></div>
+        </section>
+        <section class="bg-cream py-14 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-6 reveal reveal-left">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Profil Institusi</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-5">Kisah &amp; Jati Diri Kami</h2>
+              <p class="text-sm sm:text-[15px] leading-relaxed mb-4">Universitas Satya Wiyata Mandala (USWIM) merupakan perguruan tinggi swasta kebanggaan masyarakat Kabupaten Nabire, Provinsi Papua Tengah, yang bernaung di bawah Yayasan Pengembangan Sumberdaya Timur Nusantara.</p>
+              <p class="text-sm sm:text-[15px] leading-relaxed">Berlokasi di Jl. Sutamsu SH, Kalibobo, USWIM hadir memperluas akses pendidikan tinggi bermutu. Dengan motto <strong class="text-ink">"Gerbang Iman &amp; Ilmu"</strong>, kami membina insan cendekia yang berintegritas, berjiwa wirausaha, dan cinta tanah air.</p>
+            </div>
+            <div class="lg:col-span-6 reveal reveal-right delay-100">
+              <div class="img-zoom rounded-2xl overflow-hidden shadow-md aspect-[16/10] bg-white"><img data-media="gerbang-uswim.jpg" alt="Gerbang Utama USWIM" class="w-full h-full object-cover" /></div>
+            </div>
+          </div>
+        </section>
+        <section class="bg-cream pb-16 lg:pb-24">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-6 grid grid-cols-2 gap-4 reveal reveal-left">
+              <div class="img-zoom rounded-2xl overflow-hidden shadow-md aspect-[3/4] bg-white"><img data-media="kuliah-teknologi.jpg" alt="Mahasiswa di laboratorium" class="w-full h-full object-cover" /></div>
+              <div class="img-zoom rounded-2xl overflow-hidden shadow-md aspect-[3/4] bg-white"><img data-media="diskusi-fisip-fkip.jpg" alt="Diskusi akademik" class="w-full h-full object-cover" /></div>
+            </div>
+            <div class="lg:col-span-6 reveal reveal-right delay-100">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Arah &amp; Cita-Cita</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-5">Visi &amp; Misi USWIM</h2>
+              <div class="bg-sand/80 border-l-4 border-terracotta rounded-r-xl p-4 mb-5">
+                <p class="text-xs font-bold uppercase tracking-wider text-terracotta mb-1">Visi Universitas</p>
+                <p class="font-serif italic text-ink text-base leading-relaxed">"Menjadi perguruan tinggi unggul dan rujukan pada bidang pendidikan, ilmu pengetahuan, teknologi, dan humaniora berbasis kearifan lokal."</p>
+              </div>
+              <ul class="space-y-2.5 text-sm leading-relaxed">
+                <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-terracotta mt-2 shrink-0"></span><span>Menyelenggarakan pendidikan tinggi yang berkualitas, relevan, dan berjiwa kewirausahaan.</span></li>
+                <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-terracotta mt-2 shrink-0"></span><span>Mengembangkan penelitian inovatif dan publikasi ilmiah yang bermanfaat bagi pembangunan daerah.</span></li>
+                <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-terracotta mt-2 shrink-0"></span><span>Memperkuat pengabdian masyarakat, tata kelola kampus akuntabel, serta jejaring kerja sama nasional.</span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="bg-sand pt-16 pb-20 lg:pt-20 lg:pb-24">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto relative z-20 mb-[-64px] sm:mb-[-84px] reveal reveal-scale">
+              <button type="button" data-open-video class="relative w-full rounded-2xl overflow-hidden shadow-2xl aspect-video bg-ink group block" aria-label="Putar Video Profil USWIM">
+                <img data-media="wisuda-backdrop.jpg" alt="" class="w-full h-full object-cover opacity-70 transition-transform duration-500 group-hover:scale-105" />
+                <span class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-black/20 flex flex-col items-center justify-center p-6 text-center">
+                  <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gold text-ink flex items-center justify-center shadow-xl mb-4 transition-transform duration-300 group-hover:scale-110"><svg class="w-7 h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                  <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-1">Video Profil Kampus</span>
+                  <span class="font-serif text-white text-xl sm:text-2xl font-bold">Mengenal Kehidupan Akademik USWIM Nabire</span>
+                </span>
+              </button>
+            </div>
+            <div class="bg-white rounded-2xl shadow-md pt-24 sm:pt-28 pb-10 px-6 sm:px-10 lg:px-12 relative z-10 reveal reveal-up">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                <div class="lg:col-span-6">
+                  <p class="text-terracotta text-sm font-semibold tracking-wide mb-1.5">Kunjungi Kampus Kami</p>
+                  <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-4">Gedung Rektorat</h2>
+                  <p class="text-sm font-medium text-ink mb-4" data-set="alamat">-</p>
+                  <p class="text-sm leading-relaxed mb-6">Pusat administrasi akademik, layanan pendaftaran mahasiswa baru, konsultasi beasiswa, serta tata kelola universitas berpusat di Gedung Rektorat USWIM.</p>
+                  <div class="space-y-1.5 text-sm border-t border-[#EFEAE0] pt-5">
+                    <p><strong class="text-ink">Senin – Jumat:</strong> 08.00 – 16.00 WIT</p>
+                    <p><strong class="text-ink">Sabtu – Minggu:</strong> Tutup (layanan online tetap aktif)</p>
+                  </div>
+                </div>
+                <div class="lg:col-span-6"><div class="img-zoom rounded-xl overflow-hidden shadow-sm aspect-[16/11]"><img data-media="gedung-rektorat.jpg" alt="Gedung Rektorat USWIM" class="w-full h-full object-cover" /></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================= HALAMAN: FAKULTAS ======================= -->
+      <div data-page="fakultas" hidden>
+        <section class="subpage-hero" data-media-bg="kuliah-teknologi.jpg">
+          <div class="relative z-10 max-w-3xl mx-auto px-4 text-center pb-10">
+            <h1 class="font-serif text-white text-4xl sm:text-5xl font-bold mb-3">Fakultas &amp; Prodi</h1>
+            <p class="text-white/90 text-sm sm:text-[15px] leading-relaxed">Temukan 5 Fakultas dan Program Studi Sarjana (S1) yang dirancang menjawab kebutuhan pembangunan dan karier masa depan di Papua Tengah.</p>
+          </div>
+          <div class="wave-divider absolute bottom-0 left-0 right-0 z-10"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F7F4EC" d="M0,48 C120,86 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,14 1440,48 L1440,90 L0,90 Z"/></svg></div>
+        </section>
+        <section class="bg-cream py-14 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal reveal-up">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Program Strata-1 (S1)</p>
+              <h2 id="fakultas-heading" class="font-serif text-ink text-3xl sm:text-4xl font-bold">Fakultas Pilihan USWIM</h2>
+            </div>
+            <div id="fakultas-showcase"></div>
+          </div>
+        </section>
+        <div class="wave-divider bg-cream"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#657872" d="M0,48 C130,86 250,6 380,46 C510,86 630,10 760,46 C890,82 1010,8 1140,46 C1270,84 1370,18 1440,44 L1440,90 L0,90 Z"/></svg></div>
+        <section class="bg-sage text-white py-14 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+              <h2 class="font-serif text-gold text-3xl sm:text-4xl font-bold mb-3">Seluruh Program Studi</h2>
+              <p class="text-sm text-white/85 leading-relaxed">Saring berdasarkan fakultas untuk melihat ringkasan kurikulum dan prospek lulusan setiap program studi.</p>
+            </div>
+            <div id="prodi-tabs" class="flex flex-wrap items-center justify-center gap-2.5 mb-10"></div>
+            <div id="prodi-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+          </div>
+        </section>
+        <section class="bg-cream py-16 lg:py-20 text-center">
+          <div class="max-w-2xl mx-auto px-4">
+            <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold leading-tight mb-6">Siap Melangkah di Gerbang Iman &amp; Ilmu USWIM?</h2>
+            <div class="flex flex-wrap items-center justify-center gap-4"><a href="#/kontak" class="btn-outline">Tanya Admisi</a><a href="#/daftar" class="btn-gold">Daftar PMB Online</a></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================= HALAMAN: FASILITAS ======================= -->
+      <div data-page="fasilitas" hidden>
+        <section class="subpage-hero" data-media-bg="perpustakaan-kampus.jpg">
+          <div class="relative z-10 max-w-3xl mx-auto px-4 text-center pb-10">
+            <h1 class="font-serif text-white text-4xl sm:text-5xl font-bold mb-3">Kampus &amp; Fasilitas</h1>
+            <p class="text-white/90 text-sm sm:text-[15px] leading-relaxed">Lingkungan belajar yang kondusif, fasilitas praktikum terpadu, dan layanan akademik yang mendukung prestasi mahasiswa USWIM.</p>
+          </div>
+          <div class="wave-divider absolute bottom-0 left-0 right-0 z-10"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#EFEAE0" d="M0,48 C120,86 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,14 1440,48 L1440,90 L0,90 Z"/></svg></div>
+        </section>
+        <section class="bg-sand pt-10 pb-20 lg:pt-12 lg:pb-24">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto relative z-20 mb-[-60px] sm:mb-[-80px] reveal reveal-scale">
+              <div class="img-zoom rounded-2xl overflow-hidden shadow-xl aspect-[16/10] bg-white p-1.5"><img data-media="gerbang-uswim.jpg" alt="Kawasan kampus USWIM" class="w-full h-full object-cover rounded-xl" /></div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-sm pt-24 sm:pt-28 pb-10 sm:pb-12 px-6 sm:px-10 lg:px-12 relative z-10 reveal reveal-up">
+              <div class="text-center max-w-xl mx-auto mb-10">
+                <p class="text-terracotta text-sm font-semibold tracking-wide mb-1.5">Kampus Kalibobo · Nabire</p>
+                <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold leading-tight">Direktori Fakultas &amp; Fasilitas</h2>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 text-xs sm:text-sm">
+                <div class="bg-sage text-white rounded-xl p-6 hover:bg-sageDark transition"><h3 class="font-serif text-lg font-bold text-gold mb-3.5">Pertanian &amp; Peternakan</h3><ul class="space-y-2 text-white/90"><li>● Lahan Percobaan Pertanian</li><li>● Laboratorium Tanah</li><li>● Unit Praktik Peternakan</li><li>● Ruang Kuliah Terpadu</li></ul></div>
+                <div class="bg-sage text-white rounded-xl p-6 hover:bg-sageDark transition"><h3 class="font-serif text-lg font-bold text-gold mb-3.5">Teknologi &amp; Rekayasa</h3><ul class="space-y-2 text-white/90"><li>● Laboratorium Komputer</li><li>● Lab Jaringan &amp; Rekayasa</li><li>● Ruang Proyek &amp; Riset IT</li><li>● Studio Desain Sistem</li></ul></div>
+                <div class="bg-sage text-white rounded-xl p-6 hover:bg-sageDark transition"><h3 class="font-serif text-lg font-bold text-gold mb-3.5">FISIP</h3><ul class="space-y-2 text-white/90"><li>● Ruang Seminar &amp; Sidang</li><li>● Pusat Kajian Kebijakan Publik</li><li>● Ruang Diskusi Mahasiswa</li><li>● Ruang Kuliah Terpadu</li></ul></div>
+                <div class="bg-sage text-white rounded-xl p-6 hover:bg-sageDark transition"><h3 class="font-serif text-lg font-bold text-gold mb-3.5">FKIP</h3><ul class="space-y-2 text-white/90"><li>● Ruang Micro-Teaching</li><li>● Laboratorium Bahasa</li><li>● Pusat Praktik Kependidikan</li><li>● Ruang Media Pembelajaran</li></ul></div>
+                <div class="bg-sage text-white rounded-xl p-6 hover:bg-sageDark transition"><h3 class="font-serif text-lg font-bold text-gold mb-3.5">Perikanan &amp; Kelautan</h3><ul class="space-y-2 text-white/90"><li>● Lab Kualitas Air &amp; Akuakultur</li><li>● Unit Riset Pesisir Nabire</li><li>● Ruang Praktikum Kelautan</li><li>● Kolam Percobaan</li></ul></div>
+                <div class="bg-sage text-white rounded-xl p-6 hover:bg-sageDark transition"><h3 class="font-serif text-lg font-bold text-gold mb-3.5">Fasilitas Umum</h3><ul class="space-y-2 text-white/90"><li>● Gedung Rektorat USWIM</li><li>● Perpustakaan &amp; Ruang Baca</li><li>● Portal Akademik Digital</li><li>● Aula &amp; Area Hijau Kampus</li></ul></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="bg-cream py-16 lg:py-20">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 reveal reveal-left">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Kunjungan &amp; Kerja Sama</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-4">Kunjungi Kampus USWIM</h2>
+              <p class="text-sm sm:text-[15px] leading-relaxed mb-6">Ingin melihat langsung suasana perkuliahan, konsultasi pemilihan program studi, atau menjajaki kerja sama pendidikan? Datang langsung ke kampus utama USWIM.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-[#E6DFD1]">
+                <div><h3 class="font-serif text-ink font-bold mb-1.5">Jam Layanan</h3><p class="text-sm">Senin – Jumat</p><p class="text-sm">08.00 – 16.00 WIT</p></div>
+                <div><h3 class="font-serif text-ink font-bold mb-2">Kontak Cepat</h3><p class="text-sm mb-3">Telp: <span data-set="telepon">-</span></p><a href="#/kontak" class="btn-gold">Hubungi Kami</a></div>
+              </div>
+            </div>
+            <div class="lg:col-span-6 reveal reveal-right delay-100"><div class="img-zoom rounded-2xl overflow-hidden shadow-md aspect-[16/10] bg-white"><img data-media="gedung-rektorat.jpg" alt="Gedung Rektorat USWIM" class="w-full h-full object-cover" /></div></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================= HALAMAN: KONTAK ======================= -->
+      <div data-page="kontak" hidden>
+        <section class="subpage-hero" data-media-bg="wisuda-backdrop.jpg">
+          <div class="relative z-10 max-w-3xl mx-auto px-4 text-center pb-10">
+            <h1 class="font-serif text-white text-4xl sm:text-5xl font-bold mb-3">Kontak &amp; Admisi</h1>
+            <p class="text-white/90 text-sm sm:text-[15px] leading-relaxed">Kami siap membantu pertanyaan seputar Penerimaan Mahasiswa Baru, program studi, beasiswa, maupun kerja sama kelembagaan.</p>
+          </div>
+          <div class="wave-divider absolute bottom-0 left-0 right-0 z-10"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F7F4EC" d="M0,48 C120,86 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,14 1440,48 L1440,90 L0,90 Z"/></svg></div>
+        </section>
+        <section class="bg-cream pt-10 pb-20 lg:pb-24">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-5 reveal reveal-left">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">Admisi PMB &amp; Kerja Sama</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-4">Hubungi Kami</h2>
+              <p class="text-sm sm:text-[15px] leading-relaxed mb-6">Pendaftaran dibuka <strong class="text-ink" data-set="periode_pmb">-</strong> dengan pengumuman hasil tes pada <strong class="text-ink" data-set="tgl_pengumuman">-</strong>.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-5 border-t border-[#E6DFD1]">
+                <div><h3 class="font-serif text-ink font-bold mb-2">Kampus Utama</h3><p class="text-sm leading-relaxed" data-set="alamat">-</p><p class="text-sm text-ink font-medium mt-2.5" data-set="telepon">-</p><p class="text-xs" data-set="email">-</p></div>
+                <div><h3 class="font-serif text-ink font-bold mb-2">Jam Layanan</h3><p class="text-sm mb-4">Senin – Jumat<br />08.00 – 16.00 WIT</p><a data-wa="Halo Admin USWIM Nabire, saya ingin bertanya mengenai PMB." class="btn-sage">Chat WhatsApp</a></div>
+              </div>
+              <div class="img-zoom rounded-2xl overflow-hidden shadow-md aspect-[16/10] mt-8"><img data-media="gedung-rektorat.jpg" alt="Gedung Rektorat USWIM" class="w-full h-full object-cover" /></div>
+            </div>
+            <div class="lg:col-span-7 reveal reveal-right delay-100">
+              <div class="bg-sand rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm border border-[#E5DEC9]">
+                <h3 class="font-serif text-ink text-xl font-bold text-center mb-6">Silakan isi formulir di bawah ini</h3>
+                <div id="kontak-feedback" class="hidden mb-6 rounded-xl bg-white border border-sage/30 p-5 shadow-sm"></div>
+                <form id="form-kontak" class="space-y-4">
+                  <div><label class="form-label" for="k_nama">Nama Lengkap</label><input id="k_nama" name="nama" required maxlength="120" placeholder="Masukkan nama lengkap Anda" class="sage-input" /></div>
+                  <div><label class="form-label" for="k_kontak">Email atau Nomor WhatsApp</label><input id="k_kontak" name="kontak" required maxlength="120" placeholder="contoh@email.com / 0812-xxxx-xxxx" class="sage-input" /></div>
+                  <div><label class="form-label" for="k_topik">Pilih Keperluan</label>
+                    <select id="k_topik" name="topik" class="sage-input">
+                      <option>Pendaftaran Mahasiswa Baru (PMB)</option><option>Informasi Fakultas &amp; Program Studi</option><option>Informasi Beasiswa &amp; KIP-Kuliah</option><option>Layanan Akademik &amp; Kemahasiswaan</option><option>Kerja Sama Institusi / Media</option>
+                    </select></div>
+                  <div><label class="form-label" for="k_pesan">Pesan / Pertanyaan</label><textarea id="k_pesan" name="pesan" rows="4" required maxlength="2000" placeholder="Tuliskan pertanyaan Anda..." class="sage-input resize-y"></textarea></div>
+                  <button type="submit" class="btn-sage w-full mt-2">Kirim Pesan</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================= HALAMAN: DAFTAR PMB ======================= -->
+      <div data-page="daftar" hidden>
+        <section class="subpage-hero" data-media-bg="gerbang-uswim.jpg">
+          <div class="relative z-10 max-w-3xl mx-auto px-4 text-center pb-10">
+            <span class="inline-block mb-3 px-3 py-1 rounded-full bg-gold text-ink text-[11px] font-bold uppercase tracking-wider" data-set="pmb_status">-</span>
+            <h1 class="font-serif text-white text-4xl sm:text-5xl font-bold mb-3">Pendaftaran Mahasiswa Baru</h1>
+            <p class="text-white/90 text-sm sm:text-[15px] leading-relaxed">Isi formulir online, simpan nomor pendaftaran Anda, lalu pantau status seleksi melalui Portal Pendaftar.</p>
+          </div>
+          <div class="wave-divider absolute bottom-0 left-0 right-0 z-10"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F7F4EC" d="M0,48 C120,86 240,8 360,46 C480,84 600,10 720,46 C840,82 960,8 1080,46 C1200,84 1320,14 1440,48 L1440,90 L0,90 Z"/></svg></div>
+        </section>
+        <section class="bg-cream pt-10 pb-20 lg:pb-24">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-5">
+              <p class="text-terracotta text-sm font-semibold tracking-wide mb-2">PMB Online USWIM</p>
+              <h2 class="font-serif text-ink text-3xl sm:text-4xl font-bold mb-4">Langkah Pendaftaran</h2>
+              <ol class="space-y-4 mb-8">
+                <li class="flex gap-4"><span class="w-9 h-9 rounded-full bg-sage text-white font-bold flex items-center justify-center shrink-0">1</span><div><p class="font-serif font-bold text-ink">Isi Formulir Online</p><p class="text-sm">Lengkapi biodata, asal sekolah, dan pilihan program studi.</p></div></li>
+                <li class="flex gap-4"><span class="w-9 h-9 rounded-full bg-sage text-white font-bold flex items-center justify-center shrink-0">2</span><div><p class="font-serif font-bold text-ink">Simpan No. Pendaftaran</p><p class="text-sm">Nomor ini bersama password Anda dipakai untuk masuk Portal Pendaftar.</p></div></li>
+                <li class="flex gap-4"><span class="w-9 h-9 rounded-full bg-sage text-white font-bold flex items-center justify-center shrink-0">3</span><div><p class="font-serif font-bold text-ink">Verifikasi Panitia</p><p class="text-sm">Panitia PMB memverifikasi data dan menghubungi Anda bila diperlukan.</p></div></li>
+                <li class="flex gap-4"><span class="w-9 h-9 rounded-full bg-gold text-ink font-bold flex items-center justify-center shrink-0">4</span><div><p class="font-serif font-bold text-ink">Pengumuman Hasil</p><p class="text-sm">Hasil seleksi diumumkan <strong class="text-ink" data-set="tgl_pengumuman">-</strong> di Portal Pendaftar.</p></div></li>
+              </ol>
+              <div class="bg-white rounded-2xl p-5 border border-[#E6DFD1]">
+                <p class="text-sm mb-3">Sudah pernah mendaftar?</p>
+                <a href="#/login" class="btn-outline w-full">Masuk Portal Pendaftar</a>
+              </div>
+            </div>
+            <div class="lg:col-span-7">
+              <div class="bg-sand rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm border border-[#E5DEC9]">
+                <div id="daftar-tutup" class="hidden text-center py-10">
+                  <p class="font-serif text-ink text-2xl font-bold mb-2">Pendaftaran Sedang Ditutup</p>
+                  <p class="text-sm mb-6">Periode pendaftaran belum dibuka atau sudah berakhir. Hubungi admisi untuk informasi gelombang berikutnya.</p>
+                  <a data-wa="Halo Admin USWIM, kapan pendaftaran mahasiswa baru berikutnya dibuka?" class="btn-gold">Tanya Admisi</a>
+                </div>
+                <div id="daftar-sukses" class="hidden text-center py-6"></div>
+                <form id="form-daftar" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <h3 class="sm:col-span-2 font-serif text-ink text-xl font-bold text-center mb-2">Formulir Pendaftaran Online</h3>
+                  <div class="sm:col-span-2"><label class="form-label" for="d_nama">Nama Lengkap (sesuai ijazah)</label><input id="d_nama" name="nama_lengkap" required maxlength="120" class="sage-input" placeholder="Nama lengkap" /></div>
+                  <div><label class="form-label" for="d_email">Email</label><input id="d_email" name="email" type="email" required maxlength="120" class="sage-input" placeholder="nama@email.com" /></div>
+                  <div><label class="form-label" for="d_wa">No. WhatsApp</label><input id="d_wa" name="no_wa" required maxlength="20" pattern="[0-9+\-\s]{9,20}" class="sage-input" placeholder="0812xxxxxxxx" /></div>
+                  <div class="sm:col-span-2"><label class="form-label" for="d_sekolah">Asal Sekolah</label><input id="d_sekolah" name="asal_sekolah" required maxlength="150" class="sage-input" placeholder="Contoh: SMA Negeri 1 Nabire" /></div>
+                  <div><label class="form-label" for="d_prodi1">Pilihan Prodi 1</label><select id="d_prodi1" name="prodi_1_id" required class="sage-input"></select></div>
+                  <div><label class="form-label" for="d_prodi2">Pilihan Prodi 2 (opsional)</label><select id="d_prodi2" name="prodi_2_id" class="sage-input"></select></div>
+                  <div class="sm:col-span-2"><label class="form-label" for="d_jalur">Jalur Pendaftaran</label><select id="d_jalur" name="jalur" class="sage-input"><option value="Reguler">Reguler</option><option value="KIP-Kuliah">KIP-Kuliah (Beasiswa)</option></select></div>
+                  <div><label class="form-label" for="d_pw">Buat Password (min. 6)</label><input id="d_pw" name="password" type="password" required minlength="6" class="sage-input" placeholder="••••••" /></div>
+                  <div><label class="form-label" for="d_pw2">Ulangi Password</label><input id="d_pw2" name="password2" type="password" required minlength="6" class="sage-input" placeholder="••••••" /></div>
+                  <button type="submit" class="sm:col-span-2 btn-gold w-full mt-2">Kirim Pendaftaran</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ======================= FOOTER ======================= -->
+    <div id="footer-wave" class="wave-divider bg-cream"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#657872" d="M0,48 C130,86 250,6 380,46 C510,86 630,10 760,46 C890,82 1010,8 1140,46 C1270,84 1370,18 1440,44 L1440,90 L0,90 Z"/></svg></div>
+    <footer class="bg-sage text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14">
+        <div class="text-center max-w-xl mx-auto mb-12">
+          <div class="inline-flex items-center gap-3 mb-3">
+            <span class="w-11 h-11 rounded-full bg-white p-0.5 flex items-center justify-center shadow"><img data-media="logo-uswim.png" alt="Logo USWIM" class="w-full h-full object-contain rounded-full" /></span>
+            <span class="font-bold text-2xl tracking-wider">USWIM<span class="text-gold">.</span></span>
+          </div>
+          <p class="text-xs sm:text-sm text-white/85 leading-relaxed">Universitas Satya Wiyata Mandala — Gerbang Iman &amp; Ilmu. Menjadi perguruan tinggi unggul dan rujukan di bidang pendidikan, ilmu pengetahuan, teknologi, dan humaniora di Papua Tengah.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 border-t border-white/15 pt-10">
+          <div><h3 class="font-serif text-lg font-bold mb-4">Hubungi Kami</h3><p class="text-sm text-white/85 leading-relaxed mb-3" data-set="alamat">-</p><p class="text-sm text-white/85">Telp: <span data-set="telepon">-</span></p><p class="text-sm text-white/85">Email: <span data-set="email">-</span></p></div>
+          <div><h3 class="font-serif text-lg font-bold mb-4">Jelajahi USWIM</h3>
+            <ul class="space-y-2.5 text-sm text-white/85">
+              <li><a href="#/beranda" class="hover:text-gold transition">Beranda</a></li><li><a href="#/tentang" class="hover:text-gold transition">Tentang USWIM</a></li><li><a href="#/fakultas" class="hover:text-gold transition">Fakultas &amp; Program Studi</a></li><li><a href="#/fasilitas" class="hover:text-gold transition">Kampus &amp; Fasilitas</a></li><li><a href="#/login" class="hover:text-gold transition">Portal Pendaftar &amp; Admin</a></li>
+            </ul></div>
+          <div><h3 class="font-serif text-lg font-bold mb-4">Admisi Mahasiswa Baru</h3><p class="text-sm text-white/85 leading-relaxed mb-5">Pendaftaran dibuka <span data-set="periode_pmb">-</span>. Daftar online sekarang dan pantau status seleksi Anda.</p><a href="#/daftar" class="btn-gold">Daftar PMB</a></div>
+        </div>
+      </div>
+      <div class="bg-barDark">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+          <p>&copy; <span id="tahun-ini"></span> Universitas Satya Wiyata Mandala (USWIM) Nabire.</p>
+          <div class="flex items-center gap-2.5">
+            <a data-wa="Halo Admin USWIM Nabire." aria-label="WhatsApp USWIM" class="w-7 h-7 rounded bg-white text-barDark flex items-center justify-center hover:bg-gold transition"><svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47c6.57 0 11.92-5.35 11.92-11.92S18.63 0 12.06 0z"/></svg></a>
+            <a data-mailto aria-label="Email USWIM" class="w-7 h-7 rounded bg-white text-barDark flex items-center justify-center hover:bg-gold transition"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg></a>
+            <button type="button" data-open-video aria-label="Video Profil USWIM" class="w-7 h-7 rounded bg-white text-barDark flex items-center justify-center hover:bg-gold transition"><svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.19a3 3 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3 3 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3 3 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3 3 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a data-wa="Halo Admin USWIM Nabire, saya ingin bertanya mengenai PMB." class="floating-wa" aria-label="Hubungi Admisi PMB via WhatsApp">
+      <span class="floating-wa-pill hidden sm:inline-block">Tanya PMB!</span>
+      <span class="floating-wa-circle"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42zM12.06 21.8a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.9a9.85 9.85 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.92 9.92zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg></span>
+    </a>
+  </div>
+
+  <!-- ============================================================
+       VIEW 2: HALAMAN LOGIN (Glassmorphism)
+       ============================================================ -->
+  <div id="view-login" class="app-view glass-bg" hidden>
+    <div class="min-h-full flex items-center justify-center px-4 py-12 relative overflow-hidden">
+      <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-sage/25 blur-3xl"></div>
+      <div class="absolute -bottom-24 -right-16 w-96 h-96 rounded-full bg-gold/25 blur-3xl"></div>
+      <div class="glass relative w-full max-w-md rounded-[28px] p-7 sm:p-9">
+        <a href="#/beranda" class="flex items-center gap-3 mb-7">
+          <img data-media="logo-uswim.png" alt="Logo USWIM" class="w-12 h-12 rounded-full bg-white p-0.5 shadow" />
+          <div><p class="font-bold text-ink text-lg tracking-wider leading-tight">USWIM<span class="text-gold">.</span></p><p class="text-xs text-bodyText">Universitas Satya Wiyata Mandala</p></div>
+        </a>
+        <div class="grid grid-cols-2 gap-1 p-1 rounded-2xl bg-white/60 border border-black/5 mb-6">
+          <button type="button" data-login-tab="pendaftar" class="login-tab py-2.5 rounded-xl text-sm font-semibold transition">Calon Mahasiswa</button>
+          <button type="button" data-login-tab="admin" class="login-tab py-2.5 rounded-xl text-sm font-semibold transition">Admin</button>
+        </div>
+        <p id="login-error" class="hidden mb-4 text-sm font-medium text-red-700 bg-red-50 border border-red-100 rounded-xl px-4 py-3"></p>
+        <form id="form-login-pendaftar" class="space-y-4">
+          <h1 class="font-serif text-2xl font-bold text-ink">Portal Pendaftar</h1>
+          <p class="text-sm -mt-2">Masuk dengan nomor pendaftaran dan password yang Anda buat saat mendaftar.</p>
+          <div><label class="form-label" for="lp_no">No. Pendaftaran</label><input id="lp_no" name="no" required class="glass-input uppercase" placeholder="PMB26-0001" autocomplete="username" /></div>
+          <div><label class="form-label" for="lp_pw">Password</label><input id="lp_pw" name="password" type="password" required class="glass-input" placeholder="••••••" autocomplete="current-password" /></div>
+          <button type="submit" class="btn-sage w-full !rounded-xl">Masuk Portal</button>
+          <p class="text-center text-xs">Belum punya akun? <a href="#/daftar" class="font-semibold text-terracotta hover:underline">Daftar PMB Online</a></p>
+        </form>
+        <form id="form-login-admin" class="space-y-4" hidden>
+          <h1 class="font-serif text-2xl font-bold text-ink">Panel Admin</h1>
+          <p class="text-sm -mt-2">Khusus pengelola website dan panitia PMB USWIM.</p>
+          <div><label class="form-label" for="la_email">Email Admin</label><input id="la_email" name="email" type="email" required class="glass-input" placeholder="admin@uswim.ac.id" autocomplete="username" /></div>
+          <div><label class="form-label" for="la_pw">Password</label><input id="la_pw" name="password" type="password" required class="glass-input" placeholder="••••••" autocomplete="current-password" /></div>
+          <button type="submit" class="btn-sage w-full !rounded-xl">Masuk sebagai Admin</button>
+        </form>
+        <div id="preview-quick-login"></div>
+        <a href="#/beranda" class="block text-center text-xs font-semibold text-bodyText hover:text-ink mt-6">&larr; Kembali ke Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       VIEW 3 & 4: PANEL ADMIN & PORTAL PENDAFTAR (dirender oleh JS)
+       ============================================================ -->
+  <div id="view-admin" class="app-view glass-bg" hidden></div>
+  <div id="view-portal" class="app-view glass-bg" hidden></div>
+
+  <div id="app-modal" class="uswim-modal" role="dialog" aria-modal="true"></div>
+  <div id="toast-box" aria-live="polite"></div>
+</div>
+
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+// ======================================================================
+// KONFIGURASI APLIKASI
+// ======================================================================
+const IS_PREVIEW = false; // Ubah menjadi false SAAT DEPLOY agar mode preview & data dummy hilang dan terhubung 100% ke Supabase
+const SUPABASE_URL = "https://knuivvgoongigargrrdd.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_wZMLq6mkm4U562dLAHKPXw_o-A28biT";
+const STORAGE_BUCKET = 'uswim-media';
+// Mode preview membaca foto dari folder lokal assets/images/. Mode produksi membaca dari Supabase Storage (folder static/).
+const MEDIA_BASE = IS_PREVIEW ? 'assets/images/' : `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/static/`;
+
+const HAS_SUPABASE_CONFIG = /^https?:\/\//.test(SUPABASE_URL) && !SUPABASE_ANON_KEY.includes('ANON_KEY');
+const sb = (IS_PREVIEW || !HAS_SUPABASE_CONFIG) ? null : createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+const TOKEN_KEY = 'uswim_pendaftar_token';
+const STATUS = ['Menunggu Verifikasi', 'Terverifikasi', 'Lulus', 'Tidak Lulus'];
+const STATUS_CLS = { 'Menunggu Verifikasi': 'bg-amber-100 text-amber-800', 'Terverifikasi': 'bg-sky-100 text-sky-800', 'Lulus': 'bg-emerald-100 text-emerald-800', 'Tidak Lulus': 'bg-red-100 text-red-700' };
+const KATEGORI_BERITA = ['Admisi PMB', 'Akademik', 'Riset & Pengabdian', 'Kemahasiswaan', 'Pengumuman'];
+const PENDAFTAR_COLS = 'id,no_pendaftaran,nama_lengkap,email,no_wa,asal_sekolah,prodi_1_id,prodi_2_id,jalur,status,catatan_admin,created_at';
+
+const todayLocal = () => new Date().toLocaleDateString('sv-SE');
+const shiftDays = (d) => new Date(Date.now() + d * 86400000).toLocaleDateString('sv-SE');
+
+// ======================================================================
+// DATA PREVIEW (hanya ada di memori saat IS_PREVIEW = true)
+// ======================================================================
+const PREVIEW_ADMIN = IS_PREVIEW ? { email: 'admin@uswim.ac.id', password: 'admin123' } : null;
+const PREVIEW_PENDAFTAR = IS_PREVIEW ? { no: 'PMB26-0001', password: '123456' } : null;
+const P = IS_PREVIEW ? {
+  pengaturan: { id: 1, no_wa_pmb: '628114800000', youtube_url: '', telepon: '(0984) 21757', email: 'uswim.nabire.01@gmail.com', alamat: 'Jl. Sutamsu SH, Kalibobo, Kec. Nabire, Kab. Nabire, Papua Tengah 98818', tgl_buka: shiftDays(-7), tgl_tutup: shiftDays(30), tgl_pengumuman: shiftDays(40), pmb_dibuka: true },
+  fakultas: [
+    { id: 1, nama: 'Teknologi & Rekayasa', deskripsi: 'Rekayasa perangkat lunak, jaringan, dan sistem industri.', urutan: 1 },
+    { id: 2, nama: 'Perikanan & Kelautan', deskripsi: 'Pengelolaan sumber daya perairan dan akuakultur.', urutan: 2 }
+  ],
+  prodi: [
+    { id: 1, fakultas_id: 1, nama: 'Teknik Informatika', jenjang: 'S1', deskripsi: 'Pemrograman, basis data, keamanan jaringan, dan pengembangan sistem informasi.', akreditasi: 'Baik', aktif: true },
+    { id: 2, fakultas_id: 2, nama: 'Budidaya Perairan', jenjang: 'S1', deskripsi: 'Teknik pembenihan, manajemen kualitas air, dan tambak berkelanjutan.', akreditasi: 'Baik', aktif: true }
+  ],
+  berita: [
+    { id: 1, judul: 'Pendaftaran Mahasiswa Baru USWIM Resmi Dibuka', kategori: 'Admisi PMB', ringkasan: 'Pendaftaran online kini dapat dilakukan langsung melalui website USWIM.', isi: 'Universitas Satya Wiyata Mandala (USWIM) Nabire resmi membuka Penerimaan Mahasiswa Baru untuk lulusan SMA/SMK/MA sederajat.\nCalon mahasiswa dapat mendaftar online melalui menu Daftar PMB dan memantau status seleksi melalui Portal Pendaftar.', gambar_url: 'gerbang-uswim.jpg', tanggal: '2026-05-06', terbit: true },
+    { id: 2, judul: 'Kolaborasi Riset Perikanan di Pesisir Nabire', kategori: 'Riset & Pengabdian', ringkasan: 'Mahasiswa dan dosen mendampingi kelompok pembudidaya lokal.', isi: 'Dosen dan mahasiswa Fakultas Perikanan & Kelautan melaksanakan riset terapan pengelolaan sumber daya perairan berkelanjutan di kawasan pesisir Nabire.', gambar_url: 'praktikum-perikanan.jpg', tanggal: '2026-04-22', terbit: true }
+  ],
+  testimoni: [
+    { id: 1, nama: 'Yohana W.', keterangan: 'Alumni Ilmu Pemerintahan', kutipan: 'Kuliah di USWIM memberi fondasi kepemimpinan dan kepedulian sosial yang kuat untuk mengabdi di daerah.', foto_url: 'alumni-1.jpg', tampil: true },
+    { id: 2, nama: 'Mikael K.', keterangan: 'Alumni Teknik Informatika', kutipan: 'Praktikum dan kolaborasi di kampus membuat saya percaya diri membangun solusi digital untuk UMKM lokal.', foto_url: 'alumni-2.jpg', tampil: true }
+  ],
+  pesan_kontak: [
+    { id: 1, nama: 'Maria Tebai', kontak: '081234567890', topik: 'Informasi Beasiswa & KIP-Kuliah', pesan: 'Apakah jalur KIP-Kuliah masih dibuka untuk tahun ini?', status: 'Baru', created_at: '2026-05-10T09:00:00+09:00' }
+  ],
+  pendaftar: [
+    { id: 1, no_pendaftaran: 'PMB26-0001', password: '123456', nama_lengkap: 'Budi Waromi', email: 'budi@contoh.id', no_wa: '081298765432', asal_sekolah: 'SMA Negeri 1 Nabire', prodi_1_id: 1, prodi_2_id: 2, jalur: 'Reguler', status: 'Menunggu Verifikasi', catatan_admin: '', created_at: '2026-05-08T10:00:00+09:00' }
+  ]
+} : null;
+
+// ======================================================================
+// UTILITAS
+// ======================================================================
+const ROOT = document.getElementById('uswim-root');
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const clone = (o) => JSON.parse(JSON.stringify(o));
+const nextId = (arr) => arr.reduce((m, r) => Math.max(m, r.id), 0) + 1;
+const toNum = (v) => (v === '' || v === null || v === undefined ? null : Number(v));
+const stripPw = (r) => { const { password, ...rest } = r; return rest; };
+const mediaUrl = (v) => (!v ? '' : /^(https?:|data:|blob:)/.test(v) ? v : MEDIA_BASE + v);
+const toWa = (n) => { let d = String(n || '').replace(/\D/g, ''); if (d.startsWith('0')) d = '62' + d.slice(1); return d; };
+const waLink = (msg, no) => `https://wa.me/${toWa(no || state.settings.no_wa_pmb)}?text=${encodeURIComponent(msg)}`;
+function waBtnHtml(label, msg, cls = 'btn-gold', { no = '', fallbackHref = '#/kontak', fallbackLabel = 'Hubungi Admisi' } = {}) {
+  const num = toWa(no || state.settings.no_wa_pmb);
+  if (num) return `<a href="${esc(`https://wa.me/${num}?text=${encodeURIComponent(msg)}`)}" target="_blank" rel="noopener noreferrer" class="${cls}">${esc(label)}</a>`;
+  return fallbackHref ? `<a href="${fallbackHref}" class="${cls}">${esc(fallbackLabel)}</a>` : '';
+}
+function isPmbOpen(s = state.settings) {
+  if (!s || !s.pmb_dibuka) return false;
+  const t = todayLocal();
+  if (s.tgl_buka && t < s.tgl_buka) return false;
+  if (s.tgl_tutup && t > s.tgl_tutup) return false;
+  return true;
+}
+const paragraphs = (t) => String(t || '').split(/\n+/).filter((p) => p.trim()).map((p) => `<p>${esc(p)}</p>`).join('');
+const ytId = (u) => (String(u || '').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || [])[1] || '';
+function fmtTanggal(d, opt = { day: 'numeric', month: 'long', year: 'numeric' }) {
+  if (!d) return '-';
+  const x = new Date(String(d).length === 10 ? d + 'T00:00:00' : d);
+  return isNaN(x) ? '-' : x.toLocaleDateString('id-ID', opt);
+}
+function sbCheck({ data, error }) { if (error) throw new Error(error.message); return data; }
+const badge = (s) => `<span class="badge ${STATUS_CLS[s] || 'bg-gray-100 text-gray-700'}">${esc(s)}</span>`;
+
+const ICONS = {
+  grid: 'M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z',
+  users: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75',
+  mail: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6',
+  news: 'M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2M18 14h-8M15 18h-5M10 6h8v4h-8z',
+  quote: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z',
+  book: 'M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z',
+  settings: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z',
+  check: 'M22 11.08V12a10 10 0 1 1-5.93-9.14M22 4L12 14.01l-3-3',
+  user: 'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z',
+  calendar: 'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM16 2v4M8 2v4M3 10h18',
+  logout: 'M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9',
+  home: 'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 22V12h6v10',
+  plus: 'M12 5v14M5 12h14',
+  edit: 'M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4z',
+  trash: 'M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2',
+  search: 'M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.35-4.35',
+  eye: 'M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  phone: 'M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z',
+  key: 'M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4'
+};
+const icon = (n, cls = 'w-5 h-5') => `<svg class="${cls} shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="${ICONS[n]}"/></svg>`;
+
+function toast(msg, type = 'ok') {
+  const el = document.createElement('div');
+  el.className = `toast ${type === 'err' ? 'toast-err' : ''}`;
+  el.textContent = msg;
+  $('#toast-box').appendChild(el);
+  setTimeout(() => { el.classList.add('hide'); setTimeout(() => el.remove(), 300); }, 3400);
+}
+function setBusy(btn, busy, label = 'Memproses...') {
+  if (!btn) return;
+  if (busy) { btn.dataset.label = btn.innerHTML; btn.innerHTML = label; btn.disabled = true; }
+  else { btn.innerHTML = btn.dataset.label || btn.innerHTML; btn.disabled = false; }
+}
+let onModalClose = null;
+function openModal(inner, size = 'max-w-lg', onClose = null) {
+  if (onModalClose) { const cb = onModalClose; onModalClose = null; cb(); }
+  const wrap = $('#app-modal');
+  wrap.innerHTML = `<div class="modal-card ${size}">${inner}</div>`;
+  wrap.classList.add('is-open');
+  onModalClose = onClose;
+  wrap.onclick = (e) => { if (e.target === wrap || e.target.closest('[data-close]')) closeModal(); };
+  return wrap.firstElementChild;
+}
+function closeModal() {
+  const w = $('#app-modal');
+  w.classList.remove('is-open');
+  w.innerHTML = '';
+  if (onModalClose) { const cb = onModalClose; onModalClose = null; cb(); }
+}
+function confirmDialog(msg, okLabel = 'Ya, Hapus') {
+  return new Promise((resolve) => {
+    const c = openModal(`<div class="p-6 sm:p-7"><h3 class="font-serif text-xl font-bold text-ink mb-2">Konfirmasi</h3><p class="text-sm mb-6">${esc(msg)}</p><div class="flex justify-end gap-3"><button type="button" data-no class="btn-outline">Batal</button><button type="button" data-yes class="btn-sage !bg-red-600 hover:!bg-red-700">${esc(okLabel)}</button></div></div>`, 'max-w-sm', () => resolve(false));
+    $('[data-yes]', c).onclick = () => { onModalClose = null; closeModal(); resolve(true); };
+    $('[data-no]', c).onclick = () => { closeModal(); };
+  });
+}
+const emptyState = (msg) => `<div class="glass-card p-10 text-center"><div class="w-14 h-14 rounded-2xl bg-sage/10 text-sage flex items-center justify-center mx-auto mb-3">${icon('grid', 'w-6 h-6')}</div><p class="text-sm font-semibold text-ink">${esc(msg)}</p></div>`;
+const errorBox = (msg) => `<div class="glass-card p-6 border-red-200"><p class="font-semibold text-red-700 mb-1">Terjadi kesalahan</p><p class="text-sm">${esc(msg)}</p></div>`;
+
+// ======================================================================
+// LAPISAN DATA (Preview = memori lokal, Produksi = Supabase)
+// ======================================================================
+const api = {
+  async getPengaturan() {
+    if (IS_PREVIEW) return clone(P.pengaturan);
+    return sbCheck(await sb.from('pengaturan').select('*').eq('id', 1).maybeSingle()) || {};
+  },
+  async listFakultas() {
+    if (IS_PREVIEW) return clone(P.fakultas).sort((a, b) => a.urutan - b.urutan);
+    return sbCheck(await sb.from('fakultas').select('*').order('urutan').order('id'));
+  },
+  async listProdi({ semua = false } = {}) {
+    if (IS_PREVIEW) return clone(P.prodi).filter((p) => semua || p.aktif).sort((a, b) => a.nama.localeCompare(b.nama));
+    let q = sb.from('prodi').select('*').order('nama');
+    if (!semua) q = q.eq('aktif', true);
+    return sbCheck(await q);
+  },
+  async listBerita({ semua = false } = {}) {
+    if (IS_PREVIEW) return clone(P.berita).filter((b) => semua || b.terbit).sort((a, b) => String(b.tanggal).localeCompare(String(a.tanggal)));
+    let q = sb.from('berita').select('*').order('tanggal', { ascending: false }).order('id', { ascending: false });
+    if (!semua) q = q.eq('terbit', true);
+    return sbCheck(await q);
+  },
+  async listTestimoni({ semua = false } = {}) {
+    if (IS_PREVIEW) return clone(P.testimoni).filter((t) => semua || t.tampil);
+    let q = sb.from('testimoni').select('*').order('id');
+    if (!semua) q = q.eq('tampil', true);
+    return sbCheck(await q);
+  },
+  async kirimPesan(row) {
+    const data = { ...row, status: 'Baru' };
+    if (IS_PREVIEW) { P.pesan_kontak.push({ ...data, id: nextId(P.pesan_kontak), created_at: new Date().toISOString() }); return; }
+    sbCheck(await sb.from('pesan_kontak').insert(data));
+  },
+  async daftarPMB(form) {
+    if (IS_PREVIEW) {
+      if (!isPmbOpen(P.pengaturan)) throw new Error('Pendaftaran PMB sedang ditutup atau di luar jadwal pendaftaran.');
+      const yy = String(new Date().getFullYear()).slice(2);
+      const email = String(form.email || '').trim().toLowerCase();
+      if (P.pendaftar.some((x) => x.email.toLowerCase() === email && x.no_pendaftaran.startsWith(`PMB${yy}-`))) {
+        throw new Error('Email ini sudah terdaftar pada PMB tahun ini. Gunakan menu Masuk atau hubungi admin jika lupa nomor pendaftaran.');
+      }
+      const seq = P.pendaftar.reduce((m, x) => Math.max(m, Number(x.no_pendaftaran.split('-')[1]) || 0), 0) + 1;
+      const no = `PMB${yy}-${String(seq).padStart(4, '0')}`;
+      P.pendaftar.push({ id: nextId(P.pendaftar), no_pendaftaran: no, ...form, email, prodi_1_id: toNum(form.prodi_1_id), prodi_2_id: toNum(form.prodi_2_id), status: 'Menunggu Verifikasi', catatan_admin: '', created_at: new Date().toISOString() });
+      return no;
+    }
+    return sbCheck(await sb.rpc('daftar_pmb', { p_data: form }));
+  },
+  async loginPendaftar(no, pw) {
+    if (IS_PREVIEW) {
+      const r = P.pendaftar.find((x) => x.no_pendaftaran.toUpperCase() === no.trim().toUpperCase());
+      if (!r) return null;
+      if (r.terkunci_sampai && r.terkunci_sampai > Date.now()) {
+        const m = Math.max(1, Math.ceil((r.terkunci_sampai - Date.now()) / 60000));
+        throw new Error(`Akun terkunci sementara karena terlalu banyak percobaan gagal. Coba lagi dalam ${m} menit.`);
+      }
+      if (r.password !== pw) {
+        r.gagal_login = (r.gagal_login || 0) + 1;
+        if (r.gagal_login >= 5) {
+          r.gagal_login = 0; r.terkunci_sampai = Date.now() + 15 * 60000;
+          throw new Error('Terlalu banyak percobaan gagal. Akun dikunci selama 15 menit.');
+        }
+        return null;
+      }
+      r.gagal_login = 0; r.terkunci_sampai = null;
+      return { token: 'preview-' + r.id, ...stripPw(r) };
+    }
+    return sbCheck(await sb.rpc('pendaftar_login', { p_no: no.trim(), p_password: pw }));
+  },
+  async profilPendaftar(token) {
+    if (IS_PREVIEW) { const r = P.pendaftar.find((x) => 'preview-' + x.id === token); return r ? stripPw(r) : null; }
+    return sbCheck(await sb.rpc('pendaftar_profil', { p_token: token }));
+  },
+  async updatePendaftarSelf(token, data) {
+    if (IS_PREVIEW) {
+      const r = P.pendaftar.find((x) => 'preview-' + x.id === token);
+      if (!r) throw new Error('Sesi tidak valid, silakan masuk kembali.');
+      if (r.status !== 'Menunggu Verifikasi') throw new Error('Data tidak dapat diubah setelah diverifikasi panitia.');
+      Object.assign(r, data);
+      return stripPw(r);
+    }
+    return sbCheck(await sb.rpc('pendaftar_update', { p_token: token, p_data: data }));
+  },
+  async logoutPendaftar(token) {
+    if (IS_PREVIEW) return;
+    await sb.rpc('pendaftar_logout', { p_token: token });
+  },
+  async adminLogin(email, pw) {
+    if (IS_PREVIEW) {
+      if (email.trim().toLowerCase() !== PREVIEW_ADMIN.email || pw !== PREVIEW_ADMIN.password) throw new Error('Email atau password admin salah.');
+      sessionStorage.setItem('uswim_preview_admin', PREVIEW_ADMIN.email);
+      return { email: PREVIEW_ADMIN.email };
+    }
+    const { data, error } = await sb.auth.signInWithPassword({ email: email.trim(), password: pw });
+    if (error) throw new Error(error.message === 'Invalid login credentials' ? 'Email atau password admin salah.' : error.message);
+    const ok = sbCheck(await sb.rpc('is_admin'));
+    if (!ok) { await sb.auth.signOut(); throw new Error('Akun ini tidak terdaftar sebagai admin USWIM.'); }
+    return { email: data.user.email };
+  },
+  async adminSession() {
+    if (IS_PREVIEW) { const e = sessionStorage.getItem('uswim_preview_admin'); return e ? { email: e } : null; }
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session) return null;
+    const ok = sbCheck(await sb.rpc('is_admin'));
+    if (!ok) { await sb.auth.signOut(); return null; }
+    return { email: session.user.email };
+  },
+  async adminLogout() {
+    if (IS_PREVIEW) { sessionStorage.removeItem('uswim_preview_admin'); return; }
+    await sb.auth.signOut();
+  },
+  async insert(table, row) {
+    if (IS_PREVIEW) { P[table].push({ ...row, id: nextId(P[table]), created_at: new Date().toISOString() }); return; }
+    sbCheck(await sb.from(table).insert(row));
+  },
+  async update(table, id, row) {
+    if (IS_PREVIEW) { const r = P[table].find((x) => x.id === id); if (r) Object.assign(r, row); return; }
+    sbCheck(await sb.from(table).update(row).eq('id', id));
+  },
+  async remove(table, id) {
+    if (IS_PREVIEW) { P[table] = P[table].filter((x) => x.id !== id); return; }
+    sbCheck(await sb.from(table).delete().eq('id', id));
+  },
+  async dashboardStats() {
+    if (IS_PREVIEW) {
+      const pend = P.pendaftar;
+      const countStatus = (s) => pend.filter((x) => x.status === s).length;
+      const map = {};
+      pend.forEach((x) => { if (x.prodi_1_id) map[x.prodi_1_id] = (map[x.prodi_1_id] || 0) + 1; });
+      return {
+        total_pendaftar: pend.length,
+        menunggu: countStatus('Menunggu Verifikasi'),
+        terverifikasi: countStatus('Terverifikasi'),
+        lulus: countStatus('Lulus'),
+        pesan_baru: P.pesan_kontak.filter((m) => m.status === 'Baru').length,
+        berita_terbit: P.berita.filter((b) => b.terbit).length,
+        per_prodi: Object.entries(map).map(([prodi_id, n]) => ({ prodi_id: Number(prodi_id), n })).sort((a, b) => b.n - a.n),
+        terbaru: clone(pend).map(stripPw).sort((a, b) => b.id - a.id).slice(0, 5)
+      };
+    }
+    return sbCheck(await sb.rpc('admin_dashboard_stats'));
+  },
+  async queryPendaftarAdmin({ q = '', status = '', page = 1, pageSize = 20 } = {}) {
+    const from = (page - 1) * pageSize, to = from + pageSize - 1;
+    if (IS_PREVIEW) {
+      const kw = q.trim().toLowerCase();
+      const filtered = clone(P.pendaftar).map(stripPw).sort((a, b) => b.id - a.id)
+        .filter((p) => (!status || p.status === status) && (!kw || [p.nama_lengkap, p.no_pendaftaran, p.asal_sekolah].join(' ').toLowerCase().includes(kw)));
+      return { rows: filtered.slice(from, to + 1), total: filtered.length };
+    }
+    let req = sb.from('pendaftar').select(PENDAFTAR_COLS, { count: 'exact' });
+    if (status) req = req.eq('status', status);
+    const safe = q.replace(/[,()%*]/g, '').trim();
+    if (safe) req = req.or(`nama_lengkap.ilike.%${safe}%,no_pendaftaran.ilike.%${safe}%,asal_sekolah.ilike.%${safe}%`);
+    const { data, count, error } = await req.order('id', { ascending: false }).range(from, to);
+    if (error) throw new Error(error.message);
+    return { rows: data || [], total: count || 0 };
+  },
+  async queryPesanAdmin({ status = '', page = 1, pageSize = 20 } = {}) {
+    const from = (page - 1) * pageSize, to = from + pageSize - 1;
+    if (IS_PREVIEW) {
+      const sorted = clone(P.pesan_kontak).sort((a, b) => b.id - a.id);
+      const filtered = status ? sorted.filter((m) => m.status === status) : sorted;
+      return { rows: filtered.slice(from, to + 1), total: filtered.length, baruCount: sorted.filter((m) => m.status === 'Baru').length };
+    }
+    let req = sb.from('pesan_kontak').select('*', { count: 'exact' });
+    if (status) req = req.eq('status', status);
+    const [res, baruRes] = await Promise.all([
+      req.order('id', { ascending: false }).range(from, to),
+      sb.from('pesan_kontak').select('id', { count: 'exact', head: true }).eq('status', 'Baru')
+    ]);
+    if (res.error) throw new Error(res.error.message);
+    if (baruRes.error) throw new Error(baruRes.error.message);
+    return { rows: res.data || [], total: res.count || 0, baruCount: baruRes.count || 0 };
+  },
+  async resetPasswordPendaftar(id, pw) {
+    if (IS_PREVIEW) { const r = P.pendaftar.find((x) => x.id === id); if (r) { r.password = pw; r.gagal_login = 0; r.terkunci_sampai = null; } return; }
+    sbCheck(await sb.rpc('admin_reset_password', { p_id: id, p_password: pw }));
+  },
+  async updatePengaturan(row) {
+    if (IS_PREVIEW) { Object.assign(P.pengaturan, row); return; }
+    sbCheck(await sb.from('pengaturan').upsert({ id: 1, ...row, updated_at: new Date().toISOString() }));
+  },
+  async uploadMedia(file) {
+    if (!file.type.startsWith('image/')) throw new Error('File harus berupa gambar.');
+    if (file.size > 3 * 1024 * 1024) throw new Error('Ukuran gambar maksimal 3 MB.');
+    if (IS_PREVIEW) {
+      return await new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = () => rej(new Error('Gagal membaca file.')); fr.readAsDataURL(file); });
+    }
+    const path = `uploads/${Date.now()}-${file.name.replace(/[^\w.\-]/g, '_')}`;
+    sbCheck(await sb.storage.from(STORAGE_BUCKET).upload(path, file, { contentType: file.type, upsert: false }));
+    return sb.storage.from(STORAGE_BUCKET).getPublicUrl(path).data.publicUrl;
+  }
+};
+
+// ======================================================================
+// STATE & HELPER DATA
+// ======================================================================
+const state = { settings: {}, fakultas: [], prodi: [], prodiAll: [], berita: [], testimoni: [], admin: null, pendaftar: null, prodiFilter: 'all', beritaAll: false, publicLoaded: false, publicDirty: false };
+const prodiName = (id) => state.prodiAll.find((p) => String(p.id) === String(id))?.nama || state.prodi.find((p) => String(p.id) === String(id))?.nama || '-';
+const fakultasName = (id) => state.fakultas.find((f) => String(f.id) === String(id))?.nama || '-';
+async function ensureMaster() {
+  const [f, p] = await Promise.all([api.listFakultas(), api.listProdi({ semua: true })]);
+  state.fakultas = f; state.prodiAll = p;
+}
+
+// ======================================================================
+// WEBSITE PUBLIK
+// ======================================================================
+function applyMedia() {
+  $$('[data-media]').forEach((img) => { img.src = mediaUrl(img.dataset.media); });
+  $$('[data-media-bg]').forEach((el) => { el.style.backgroundImage = `url('${mediaUrl(el.dataset.mediaBg)}')`; });
+}
+function applySettings() {
+  const s = state.settings || {};
+  const map = {
+    telepon: s.telepon, email: s.email, alamat: s.alamat,
+    periode_pmb: s.tgl_buka && s.tgl_tutup ? `${fmtTanggal(s.tgl_buka, { day: 'numeric', month: 'long' })} – ${fmtTanggal(s.tgl_tutup)}` : '-',
+    tgl_pengumuman: fmtTanggal(s.tgl_pengumuman),
+    pmb_status: isPmbOpen(s) ? 'Pendaftaran Dibuka' : 'Pendaftaran Ditutup'
+  };
+  $$('[data-set]').forEach((el) => { el.textContent = map[el.dataset.set] || '-'; });
+  const hasWa = !!toWa(s.no_wa_pmb);
+  $$('[data-wa]').forEach((a) => {
+    if (hasWa) { a.href = waLink(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    else { a.href = '#/kontak'; a.removeAttribute('target'); a.removeAttribute('rel'); }
+  });
+  $$('[data-mailto]').forEach((a) => { a.href = 'mailto:' + (s.email || ''); });
+}
+function renderBerita() {
+  const box = $('#berita-grid');
+  const more = $('#berita-more');
+  const list = state.beritaAll ? state.berita : state.berita.slice(0, 3);
+  if (!list.length) {
+    box.innerHTML = `<p class="md:col-span-3 text-center text-sm py-10 bg-white/60 rounded-xl">Belum ada berita & agenda yang diterbitkan.</p>`;
+    more.innerHTML = '';
+    return;
+  }
+  box.innerHTML = list.map((b, i) => `
+    <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col reveal reveal-up ${i % 3 ? 'delay-' + (i % 3) * 100 : ''}">
+      <button type="button" data-berita="${b.id}" class="img-zoom block aspect-[16/10] w-full bg-sand">${b.gambar_url ? `<img src="${esc(mediaUrl(b.gambar_url))}" alt="${esc(b.judul)}" loading="lazy" class="w-full h-full object-cover" />` : ''}</button>
+      <div class="p-6 flex-1 flex flex-col justify-between">
+        <div><span class="text-xs font-semibold text-terracotta">${esc(fmtTanggal(b.tanggal))} · ${esc(b.kategori)}</span>
+        <h3 class="font-serif text-ink text-lg font-bold mt-1.5 mb-2.5 leading-snug"><button type="button" data-berita="${b.id}" class="text-left hover:text-terracotta transition">${esc(b.judul)}</button></h3></div>
+        <p class="text-xs text-bodyText/80">${esc(b.ringkasan)}</p>
+      </div>
+    </article>`).join('');
+  more.innerHTML = state.berita.length > 3
+    ? `<button type="button" data-berita-more class="btn-outline">${state.beritaAll ? 'Tampilkan Lebih Sedikit' : `Tampilkan Semua Berita (${state.berita.length})`}</button>`
+    : '';
+  observeReveal(box);
+}
+const FAK_IMAGES = ['praktikum-pertanian.jpg', 'diskusi-fisip-fkip.jpg', 'kuliah-teknologi.jpg', 'perpustakaan-kampus.jpg', 'praktikum-perikanan.jpg'];
+function fakImage(nama, idx) {
+  const n = String(nama || '').toLowerCase();
+  if (n.includes('teknologi') || n.includes('rekayasa')) return 'kuliah-teknologi.jpg';
+  if (n.includes('pertanian') || n.includes('peternakan')) return 'praktikum-pertanian.jpg';
+  if (n.includes('perikanan') || n.includes('kelautan')) return 'praktikum-perikanan.jpg';
+  if (n.includes('keguruan') || n.includes('pendidikan') || n.includes('fkip')) return 'perpustakaan-kampus.jpg';
+  if (n.includes('sosial') || n.includes('politik') || n.includes('fisip')) return 'diskusi-fisip-fkip.jpg';
+  return FAK_IMAGES[idx % FAK_IMAGES.length];
+}
+function renderFakultasShowcase() {
+  const heading = $('#fakultas-heading');
+  const box = $('#fakultas-showcase');
+  if (!box) return;
+  const faks = state.fakultas;
+  if (heading) heading.textContent = faks.length ? `${faks.length} Fakultas Pilihan USWIM` : 'Fakultas Pilihan USWIM';
+  if (!faks.length) { box.innerHTML = `<p class="text-center text-sm py-8 bg-white/60 rounded-xl">Belum ada data fakultas.</p>`; return; }
+  const prodiList = (fid) => state.prodi.filter((p) => String(p.fakultas_id) === String(fid)).map((p) => p.nama).join(', ');
+  const cols = faks.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3';
+  box.innerHTML = `<div class="grid grid-cols-1 ${cols} gap-7">${faks.map((f, i) => {
+    const prodis = prodiList(f.id);
+    return `<article class="reveal reveal-up ${i % 3 ? 'delay-' + (i % 3) * 100 : ''}">
+      <div class="img-zoom rounded-xl overflow-hidden shadow-sm mb-4 aspect-[16/10] bg-white"><img src="${esc(mediaUrl(fakImage(f.nama, i)))}" alt="${esc(f.nama)}" loading="lazy" class="w-full h-full object-cover" /></div>
+      <h3 class="font-serif text-terracotta text-xl font-bold mb-2">${esc(f.nama)}</h3>
+      ${f.deskripsi ? `<p class="text-sm leading-relaxed mb-2">${esc(f.deskripsi)}</p>` : ''}
+      ${prodis ? `<p class="text-xs leading-relaxed text-bodyText/90"><strong class="text-ink">Prodi:</strong> ${esc(prodis)}.</p>` : ''}
+    </article>`;
+  }).join('')}</div>`;
+  observeReveal(box);
+}
+function renderTestimoni() {
+  const sec = $('#section-testimoni');
+  sec.hidden = !state.testimoni.length;
+  $('#testimoni-list').innerHTML = state.testimoni.map((t, i) => `
+    <article class="bg-white rounded-xl p-5 sm:p-6 shadow-xl flex flex-col sm:flex-row items-start gap-4 sm:gap-5 reveal reveal-right ${i ? 'delay-100' : ''}">
+      ${t.foto_url ? `<img src="${esc(mediaUrl(t.foto_url))}" alt="${esc(t.nama)}" loading="lazy" class="w-20 h-20 sm:w-24 sm:h-24 rounded-lg object-cover shrink-0 shadow-sm" />` : ''}
+      <div><h3 class="font-serif text-terracotta text-lg font-bold">${esc(t.nama)}</h3>
+      <p class="text-[11px] uppercase tracking-wider text-bodyText/75 font-semibold mb-2">${esc(t.keterangan)}</p>
+      <p class="text-sm leading-relaxed">"${esc(t.kutipan)}"</p></div>
+    </article>`).join('');
+  observeReveal(sec);
+}
+function renderProdi() {
+  const f = state.prodiFilter;
+  $('#prodi-tabs').innerHTML = [`<button type="button" class="filter-tab ${f === 'all' ? 'active' : ''}" data-prodi-tab="all">Semua (${state.prodi.length} Prodi)</button>`]
+    .concat(state.fakultas.map((x) => `<button type="button" class="filter-tab ${String(f) === String(x.id) ? 'active' : ''}" data-prodi-tab="${x.id}">${esc(x.nama)}</button>`)).join('');
+  const list = f === 'all' ? state.prodi : state.prodi.filter((p) => String(p.fakultas_id) === String(f));
+  $('#prodi-grid').innerHTML = list.length ? list.map((p) => `
+    <article class="bg-white/10 border border-white/15 rounded-xl p-5 hover:bg-white/15 transition">
+      <span class="text-[11px] font-semibold uppercase tracking-wider text-gold">${esc(p.jenjang)} · ${esc(fakultasName(p.fakultas_id))}</span>
+      <h4 class="font-serif text-lg font-bold mt-1 mb-2">${esc(p.nama)}</h4>
+      <p class="text-xs sm:text-sm text-white/85 leading-relaxed">${esc(p.deskripsi)}</p>
+      ${p.akreditasi ? `<span class="inline-block mt-3 text-[11px] px-2.5 py-1 rounded-full bg-gold/20 text-gold font-semibold">Akreditasi: ${esc(p.akreditasi)}</span>` : ''}
+    </article>`).join('') : `<p class="col-span-full text-center text-white/80 text-sm py-8">Belum ada program studi.</p>`;
+}
+function prodiOptions(selected, { kosong = 'Pilih program studi', list = state.prodi } = {}) {
+  return `<option value="">${esc(kosong)}</option>` + list.map((p) => `<option value="${p.id}" ${String(p.id) === String(selected ?? '') ? 'selected' : ''}>${esc(p.nama)} (${esc(p.jenjang)})</option>`).join('');
+}
+function renderDaftarForm() {
+  const buka = isPmbOpen();
+  $('#daftar-tutup').classList.toggle('hidden', buka);
+  if (!$('#daftar-sukses').classList.contains('hidden')) return;
+  $('#form-daftar').classList.toggle('hidden', !buka);
+  $('#d_prodi1').innerHTML = prodiOptions('');
+  $('#d_prodi2').innerHTML = prodiOptions('', { kosong: 'Tidak memilih' });
+}
+async function loadPublicData() {
+  try {
+    const [s, f, p, b, t] = await Promise.all([api.getPengaturan(), api.listFakultas(), api.listProdi(), api.listBerita(), api.listTestimoni()]);
+    Object.assign(state, { settings: s || {}, fakultas: f, prodi: p, berita: b, testimoni: t, publicDirty: false });
+  } catch (e) {
+    console.error(e);
+    toast('Gagal memuat data website: ' + e.message, 'err');
+  }
+  applySettings(); renderBerita(); renderTestimoni(); renderFakultasShowcase(); renderProdi(); renderDaftarForm();
+}
+function openBerita(id) {
+  const b = state.berita.find((x) => String(x.id) === String(id));
+  if (!b) return;
+  openModal(`
+    ${b.gambar_url ? `<div class="aspect-[16/9] bg-ink"><img src="${esc(mediaUrl(b.gambar_url))}" alt="" class="w-full h-full object-cover" /></div>` : ''}
+    <div class="p-6 sm:p-7">
+      <p class="text-xs font-semibold text-terracotta mb-1.5">${esc(fmtTanggal(b.tanggal))} · ${esc(b.kategori)}</p>
+      <h3 class="font-serif text-ink text-2xl font-bold leading-snug mb-4">${esc(b.judul)}</h3>
+      <div class="text-sm leading-relaxed space-y-3">${paragraphs(b.isi || b.ringkasan)}</div>
+      <div class="mt-6 flex justify-end gap-3"><button type="button" data-close class="btn-outline">Tutup</button><a href="#/daftar" data-close class="btn-gold">Daftar PMB</a></div>
+    </div>`, 'max-w-xl');
+}
+function openVideo() {
+  const id = ytId(state.settings.youtube_url);
+  openModal(`
+    <div class="bg-ink text-white px-6 py-4 flex items-center justify-between"><h3 class="font-serif text-lg font-bold">Video Profil USWIM</h3><button type="button" data-close class="text-white/75 hover:text-gold text-2xl leading-none" aria-label="Tutup">&times;</button></div>
+    <div class="p-5">${id
+      ? `<div class="aspect-video rounded-xl overflow-hidden bg-black"><iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0" class="w-full h-full" title="Video Profil USWIM" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`
+      : `<div class="aspect-video rounded-xl bg-sand flex flex-col items-center justify-center text-center p-6"><img src="${esc(mediaUrl('logo-uswim.png'))}" alt="" class="w-16 h-16 mb-3" /><p class="font-serif text-ink text-xl font-bold mb-1">Video profil belum tersedia</p><p class="text-sm">Admin dapat menambahkan link YouTube melalui menu Pengaturan Situs.</p></div>`}</div>`, 'max-w-3xl');
+}
+
+// ---------- Scroll reveal (root = #uswim-root agar selalu akurat di dalam container scroll) ----------
+const revealObserver = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-visible'); revealObserver.unobserve(en.target); } });
+}, { root: ROOT, threshold: 0.08, rootMargin: '0px 0px -24px 0px' }) : null;
+function observeReveal(scope = document) {
+  $$('.reveal:not(.is-visible)', scope).forEach((el) => (revealObserver ? revealObserver.observe(el) : el.classList.add('is-visible')));
+}
+
+// ======================================================================
+// ROUTER
+// ======================================================================
+const PUBLIC_PAGES = { beranda: 'Beranda', tentang: 'Tentang USWIM', fakultas: 'Fakultas & Prodi', fasilitas: 'Kampus & Fasilitas', kontak: 'Kontak & Admisi', daftar: 'Daftar PMB Online' };
+function showView(name) {
+  $$('.app-view').forEach((v) => { v.hidden = v.id !== 'view-' + name; });
+  closeModal();
+  ROOT.scrollTo({ top: 0 });
+}
+async function router() {
+  const [route, sub] = (location.hash.replace(/^#\/?/, '') || 'beranda').split('/');
+  try {
+    if (PUBLIC_PAGES[route]) return await showPublic(route);
+    if (route === 'login') return showLogin(sub);
+    if (route === 'admin') return await showAdmin(sub || 'dashboard');
+    if (route === 'portal') return await showPortal(sub || 'status');
+    return await showPublic('beranda');
+  } catch (e) {
+    console.error(e);
+    toast(e.message, 'err');
+  }
+}
+async function showPublic(page) {
+  showView('public');
+  $$('[data-page]').forEach((s) => { s.hidden = s.dataset.page !== page; });
+  $$('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === page));
+  const fw = $('#footer-wave');
+  if (fw) { fw.classList.toggle('bg-sand', page === 'tentang'); fw.classList.toggle('bg-cream', page !== 'tentang'); }
+  $('#mobile-menu').classList.add('hidden');
+  document.title = `${PUBLIC_PAGES[page]} — USWIM Nabire`;
+  if (!state.publicLoaded || state.publicDirty) { state.publicLoaded = true; await loadPublicData(); }
+  const activePage = $(`[data-page="${page}"]`);
+  if (activePage) requestAnimationFrame(() => observeReveal(activePage));
+}
+
+// ======================================================================
+// LOGIN
+// ======================================================================
+function setLoginTab(tab) {
+  $$('[data-login-tab]').forEach((b) => {
+    const on = b.dataset.loginTab === tab;
+    b.classList.toggle('bg-sage', on); b.classList.toggle('text-white', on); b.classList.toggle('shadow', on); b.classList.toggle('text-bodyText', !on);
+  });
+  $('#form-login-pendaftar').hidden = tab !== 'pendaftar';
+  $('#form-login-admin').hidden = tab !== 'admin';
+  $('#login-error').classList.add('hidden');
+}
+function showLogin(sub) {
+  showView('login');
+  document.title = 'Masuk — USWIM Nabire';
+  setLoginTab(sub === 'admin' ? 'admin' : 'pendaftar');
+}
+const loginError = (msg) => { const el = $('#login-error'); el.textContent = msg; el.classList.remove('hidden'); };
+async function doLoginPendaftar(no, pw, btn) {
+  setBusy(btn, true);
+  try {
+    const r = await api.loginPendaftar(no, pw);
+    if (!r) throw new Error('No. pendaftaran atau password salah.');
+    sessionStorage.setItem(TOKEN_KEY, r.token);
+    state.pendaftar = r;
+    $('#form-login-pendaftar').reset();
+    toast(`Selamat datang, ${r.nama_lengkap}!`);
+    location.hash = '#/portal/status';
+  } catch (e) { loginError(e.message); } finally { setBusy(btn, false); }
+}
+async function doLoginAdmin(email, pw, btn) {
+  setBusy(btn, true);
+  try {
+    state.admin = await api.adminLogin(email, pw);
+    $('#form-login-admin').reset();
+    toast('Berhasil masuk sebagai admin.');
+    location.hash = '#/admin/dashboard';
+  } catch (e) { loginError(e.message); } finally { setBusy(btn, false); }
+}
+
+// ======================================================================
+// SHELL DASHBOARD (Sidebar desktop + Bottom Nav mobile)
+// ======================================================================
+function renderShell(view, { subtitle, menus, active, base, userLabel, onLogout }) {
+  const nav = (cls) => menus.map((m) => `<a href="#/${base}/${m.key}" class="${cls} ${m.key === active ? 'active' : ''}">${icon(m.icon)}<span>${esc(cls === 'bottom-link' ? (m.short || m.label) : m.label)}</span></a>`).join('');
+  view.innerHTML = `
+    <aside class="dash-sidebar glass">
+      <a href="#/beranda" class="flex items-center gap-3 mb-8 px-1"><img src="${esc(mediaUrl('logo-uswim.png'))}" alt="" class="w-11 h-11 rounded-full bg-white p-0.5 shadow" /><div><p class="font-bold text-ink tracking-wider leading-tight">USWIM<span class="text-gold">.</span></p><p class="text-[11px]">${esc(subtitle)}</p></div></a>
+      <nav class="flex flex-col gap-1.5 flex-1">${nav('side-link')}</nav>
+      <div class="border-t border-black/5 pt-4 mt-4 space-y-1.5">
+        <a href="#/beranda" class="side-link">${icon('home')}<span>Lihat Website</span></a>
+        <button type="button" data-logout class="side-link w-full !text-red-600">${icon('logout')}<span>Keluar</span></button>
+      </div>
+    </aside>
+    <main class="dash-main">
+      <header class="dash-header glass">
+        <div class="min-w-0"><p class="text-xs">${esc(subtitle)}</p><h1 class="font-serif text-xl sm:text-2xl font-bold text-ink truncate">${esc(menus.find((m) => m.key === active)?.label || '')}</h1></div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="hidden sm:inline-flex text-xs px-3 py-1.5 rounded-full bg-sage/10 text-sageDark font-semibold max-w-[220px] truncate">${esc(userLabel)}</span>
+          <a href="#/beranda" class="lg:hidden icon-btn" aria-label="Lihat website">${icon('home')}</a>
+          <button type="button" data-logout class="lg:hidden icon-btn !text-red-600" aria-label="Keluar">${icon('logout')}</button>
+        </div>
+      </header>
+      <div id="dash-content"><div class="glass-card p-8 text-center text-sm">Memuat data...</div></div>
+    </main>
+    <nav class="dash-bottom glass">${nav('bottom-link')}</nav>`;
+  $$('[data-logout]', view).forEach((b) => { b.onclick = onLogout; });
+  return $('#dash-content', view);
+}
+
+// ---------- Generator form serbaguna ----------
+function fieldHtml(f, v) {
+  const id = 'f_' + f.name;
+  const req = f.required ? 'required' : '';
+  const dis = f.disabled ? 'disabled' : '';
+  const span = f.full ? 'sm:col-span-2' : '';
+  const label = `<label for="${id}" class="form-label">${esc(f.label)}${f.required ? ' <span class="text-terracotta">*</span>' : ''}</label>`;
+  switch (f.type) {
+    case 'textarea':
+      return `<div class="sm:col-span-2">${label}<textarea id="${id}" name="${f.name}" rows="${f.rows || 4}" class="glass-input resize-y" ${req} ${dis}>${esc(v)}</textarea></div>`;
+    case 'select':
+      return `<div class="${span}">${label}<select id="${id}" name="${f.name}" class="glass-input" ${req} ${dis}>${f.options.map((o) => `<option value="${esc(o.value)}" ${String(o.value) === String(v ?? '') ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select></div>`;
+    case 'checkbox':
+      return `<label class="sm:col-span-2 flex items-center gap-3 p-3 rounded-xl bg-white/60 border border-black/5 cursor-pointer"><input type="checkbox" name="${f.name}" ${v ? 'checked' : ''} class="w-4 h-4 accent-[#657872]" /> <span class="text-sm font-semibold text-ink">${esc(f.label)}</span></label>`;
+    case 'image':
+      return `<div class="sm:col-span-2">${label}<div class="flex items-center gap-4"><div class="w-24 h-20 rounded-xl bg-sand overflow-hidden shrink-0 border border-black/5"><img data-img-preview="${f.name}" src="${esc(mediaUrl(v))}" alt="" class="w-full h-full object-cover ${v ? '' : 'hidden'}" /></div><div class="flex-1 space-y-2 min-w-0"><input id="${id}" name="${f.name}" value="${esc(v)}" class="glass-input" placeholder="URL gambar atau unggah file" /><label class="btn-mini">${icon('plus', 'w-4 h-4')} Unggah Foto<input type="file" accept="image/*" data-upload="${f.name}" class="hidden" /></label></div></div></div>`;
+    default:
+      return `<div class="${span}">${label}<input id="${id}" name="${f.name}" type="${f.type || 'text'}" value="${esc(v)}" class="glass-input" ${f.placeholder ? `placeholder="${esc(f.placeholder)}"` : ''} ${f.min !== undefined ? `minlength="${f.min}"` : ''} ${req} ${dis} /></div>`;
+  }
+}
+function collectForm(form, fields) {
+  const out = {};
+  fields.forEach((f) => {
+    const el = form.elements[f.name];
+    if (!el || f.disabled) return;
+    if (f.type === 'checkbox') { out[f.name] = el.checked; return; }
+    let v = el.value.trim();
+    if (f.numeric) v = v === '' ? (f.defaultVal ?? null) : Number(v);
+    else if (f.type === 'date' && v === '') v = null;
+    out[f.name] = v;
+  });
+  return out;
+}
+function wireImageFields(scope) {
+  $$('[data-upload]', scope).forEach((inp) => {
+    inp.addEventListener('change', async () => {
+      const file = inp.files[0]; if (!file) return;
+      const name = inp.dataset.upload;
+      const lbl = inp.closest('label');
+      try {
+        lbl.classList.add('opacity-60');
+        const url = await api.uploadMedia(file);
+        scope.querySelector(`[name="${name}"]`).value = url;
+        const pv = scope.querySelector(`[data-img-preview="${name}"]`); pv.src = mediaUrl(url); pv.classList.remove('hidden');
+        toast('Foto berhasil diunggah.');
+      } catch (e) { toast(e.message, 'err'); } finally { lbl.classList.remove('opacity-60'); inp.value = ''; }
+    });
+  });
+  $$('[data-img-preview]', scope).forEach((pv) => {
+    const input = scope.querySelector(`[name="${pv.dataset.imgPreview}"]`);
+    input.addEventListener('change', () => { pv.src = mediaUrl(input.value.trim()); pv.classList.toggle('hidden', !input.value.trim()); });
+  });
+}
+function openForm({ title, fields, values = {}, submitLabel = 'Simpan', onSubmit }) {
+  const card = openModal(`
+    <form class="p-6 sm:p-7">
+      <div class="flex items-center justify-between mb-5"><h3 class="font-serif text-xl font-bold text-ink">${esc(title)}</h3><button type="button" data-close class="icon-btn" aria-label="Tutup">&times;</button></div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">${fields.map((f) => fieldHtml(f, values[f.name])).join('')}</div>
+      <div class="flex justify-end gap-3 mt-6"><button type="button" data-close class="btn-outline">Batal</button><button type="submit" class="btn-sage">${esc(submitLabel)}</button></div>
+    </form>`, 'max-w-2xl');
+  const form = $('form', card);
+  wireImageFields(form);
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = $('[type="submit"]', form);
+    setBusy(btn, true, 'Menyimpan...');
+    try { await onSubmit(collectForm(form, fields)); closeModal(); }
+    catch (err) { toast(err.message, 'err'); setBusy(btn, false); }
+  });
+}
+
+// ======================================================================
+// PANEL ADMIN
+// ======================================================================
+const ADMIN_MENUS = [
+  { key: 'dashboard', label: 'Dashboard', icon: 'grid' },
+  { key: 'pendaftar', label: 'Pendaftar PMB', short: 'Pendaftar', icon: 'users' },
+  { key: 'pesan', label: 'Pesan Masuk', short: 'Pesan', icon: 'mail' },
+  { key: 'berita', label: 'Berita & Agenda', short: 'Berita', icon: 'news' },
+  { key: 'testimoni', label: 'Testimoni Alumni', short: 'Testimoni', icon: 'quote' },
+  { key: 'akademik', label: 'Fakultas & Prodi', short: 'Prodi', icon: 'book' },
+  { key: 'pengaturan', label: 'Pengaturan Situs', short: 'Setelan', icon: 'settings' }
+];
+async function showAdmin(page) {
+  if (!state.admin) state.admin = await api.adminSession().catch(() => null);
+  if (!state.admin) { location.hash = '#/login/admin'; return; }
+  if (!ADMIN_PAGES[page]) page = 'dashboard';
+  showView('admin');
+  document.title = 'Panel Admin — USWIM';
+  const content = renderShell($('#view-admin'), {
+    subtitle: 'Panel Admin USWIM', menus: ADMIN_MENUS, active: page, base: 'admin', userLabel: state.admin.email,
+    onLogout: async () => { await api.adminLogout(); state.admin = null; toast('Anda telah keluar.'); location.hash = '#/login/admin'; }
+  });
+  try { await ensureMaster(); await ADMIN_PAGES[page](content); }
+  catch (e) { content.innerHTML = errorBox(e.message); }
+}
+const refreshAdmin = () => router();
+const markPublicDirty = () => { state.publicDirty = true; };
+const pageHead = (title, desc, btn = '') => `<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5"><div><h2 class="font-serif text-lg font-bold text-ink">${esc(title)}</h2><p class="text-xs">${esc(desc)}</p></div>${btn}</div>`;
+
+const ADMIN_PAGES = {
+  async dashboard(el) {
+    const d = await api.dashboardStats();
+    const stats = [
+      ['Total Pendaftar', d.total_pendaftar || 0, 'users', 'bg-sage/15 text-sageDark'],
+      ['Menunggu Verifikasi', d.menunggu || 0, 'calendar', 'bg-amber-100 text-amber-700'],
+      ['Terverifikasi', d.terverifikasi || 0, 'check', 'bg-sky-100 text-sky-700'],
+      ['Lulus Seleksi', d.lulus || 0, 'check', 'bg-emerald-100 text-emerald-700'],
+      ['Pesan Baru', d.pesan_baru || 0, 'mail', 'bg-orange-100 text-orange-700'],
+      ['Berita Terbit', d.berita_terbit || 0, 'news', 'bg-sage/15 text-sageDark']
+    ];
+    const perProdi = (d.per_prodi || []).map((x) => ({ nama: prodiName(x.prodi_id), n: x.n }));
+    const max = Math.max(1, ...perProdi.map((x) => x.n));
+    const terbaru = d.terbaru || [];
+    el.innerHTML = `
+      <div class="grid grid-cols-2 xl:grid-cols-3 gap-4 mb-6">${stats.map(([l, n, ic, cls]) => `
+        <div class="glass-card p-5 flex items-center gap-4"><div class="w-12 h-12 rounded-2xl flex items-center justify-center ${cls}">${icon(ic, 'w-6 h-6')}</div><div><p class="text-2xl font-bold text-ink leading-none">${n}</p><p class="text-xs mt-1">${l}</p></div></div>`).join('')}
+      </div>
+      <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
+        <div class="glass-card p-6"><h3 class="font-serif font-bold text-ink mb-4">Peminat per Program Studi (Pilihan 1)</h3>
+          ${perProdi.length ? perProdi.map((x) => `<div class="mb-3"><div class="flex justify-between text-xs mb-1"><span class="font-semibold text-ink">${esc(x.nama)}</span><span>${x.n}</span></div><div class="h-2.5 rounded-full bg-sage/10 overflow-hidden"><div class="h-full rounded-full bg-sage" style="width:${(x.n / max) * 100}%"></div></div></div>`).join('') : '<p class="text-sm">Belum ada data pendaftar.</p>'}
+        </div>
+        <div class="glass-card p-6"><div class="flex items-center justify-between mb-4"><h3 class="font-serif font-bold text-ink">Pendaftar Terbaru</h3><a href="#/admin/pendaftar" class="text-xs font-semibold text-terracotta">Lihat semua &rarr;</a></div>
+          ${terbaru.length ? terbaru.map((p) => `<div class="flex items-center justify-between gap-3 py-2.5 border-b border-black/5 last:border-0"><div class="min-w-0"><p class="text-sm font-semibold text-ink truncate">${esc(p.nama_lengkap)}</p><p class="text-xs">${esc(p.no_pendaftaran)} · ${esc(prodiName(p.prodi_1_id))}</p></div>${badge(p.status)}</div>`).join('') : '<p class="text-sm">Belum ada data pendaftar.</p>'}
+        </div>
+      </div>`;
+  },
+
+  async pendaftar(el) {
+    const pageSize = 20;
+    let page = 1, rows = [], timer = null;
+    el.innerHTML = `
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5"><div><h2 class="font-serif text-lg font-bold text-ink">Data Pendaftar PMB</h2><p id="pend-meta" class="text-xs">Memuat data...</p></div></div>
+      <div class="glass-card p-4 mb-5 flex flex-col sm:flex-row gap-3">
+        <div class="relative flex-1"><span class="absolute left-3 top-1/2 -translate-y-1/2 text-bodyText/60">${icon('search', 'w-4 h-4')}</span><input id="q-pend" class="glass-input !pl-9" placeholder="Cari nama, no. pendaftaran, atau sekolah" /></div>
+        <select id="f-status" class="glass-input sm:!w-56"><option value="">Semua Status</option>${STATUS.map((s) => `<option>${s}</option>`).join('')}</select>
+      </div>
+      <div id="pend-list"></div>`;
+    const load = async () => {
+      const q = $('#q-pend').value.trim(), status = $('#f-status').value;
+      $('#pend-list').innerHTML = '<div class="glass-card p-8 text-center text-sm">Memuat data...</div>';
+      try {
+        const res = await api.queryPendaftarAdmin({ q, status, page, pageSize });
+        rows = res.rows;
+        const pages = Math.max(1, Math.ceil(res.total / pageSize));
+        if (page > pages) { page = pages; return load(); }
+        $('#pend-meta').textContent = `${res.total} pendaftar ditemukan`;
+        $('#pend-list').innerHTML = rows.length ? `
+          <div class="glass-card overflow-x-auto"><table class="data-table"><thead><tr><th>No. Pendaftaran</th><th>Nama</th><th>Prodi Pilihan 1</th><th>Jalur</th><th>Tanggal</th><th>Status</th><th></th></tr></thead><tbody>
+          ${rows.map((p) => `<tr><td class="font-semibold whitespace-nowrap">${esc(p.no_pendaftaran)}</td><td><p class="font-semibold">${esc(p.nama_lengkap)}</p><p class="text-xs text-bodyText">${esc(p.asal_sekolah)}</p></td><td>${esc(prodiName(p.prodi_1_id))}</td><td>${esc(p.jalur)}</td><td class="whitespace-nowrap">${esc(fmtTanggal(p.created_at, { day: 'numeric', month: 'short', year: 'numeric' }))}</td><td>${badge(p.status)}</td><td><button type="button" data-detail="${p.id}" class="btn-mini">${icon('eye', 'w-4 h-4')} Detail</button></td></tr>`).join('')}
+          </tbody></table></div>
+          ${pages > 1 ? `<div class="flex items-center justify-between mt-4 text-xs"><button type="button" data-pg="${page - 1}" class="btn-mini" ${page <= 1 ? 'disabled' : ''}>&larr; Sebelumnya</button><span class="font-semibold text-ink">Halaman ${page} dari ${pages}</span><button type="button" data-pg="${page + 1}" class="btn-mini" ${page >= pages ? 'disabled' : ''}>Berikutnya &rarr;</button></div>` : ''}`
+          : emptyState(q || status ? 'Tidak ada pendaftar yang cocok dengan pencarian.' : 'Belum ada data pendaftar.');
+      } catch (err) { $('#pend-list').innerHTML = errorBox(err.message); }
+    };
+    $('#q-pend').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { page = 1; load(); }, 250); });
+    $('#f-status').addEventListener('change', () => { page = 1; load(); });
+    el.addEventListener('click', (e) => {
+      const pg = e.target.closest('[data-pg]');
+      if (pg && !pg.disabled) { page = Number(pg.dataset.pg); load(); return; }
+      const b = e.target.closest('[data-detail]');
+      if (b) openPendaftarDetail(rows.find((p) => String(p.id) === b.dataset.detail));
+    });
+    await load();
+  },
+
+  async pesan(el) {
+    const pageSize = 20;
+    let page = 1, status = '';
+    el.innerHTML = `
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+        <div><h2 class="font-serif text-lg font-bold text-ink">Pesan Masuk</h2><p id="pesan-meta" class="text-xs">Memuat data...</p></div>
+        <select id="f-pesan" class="glass-input sm:!w-48"><option value="">Semua Status</option><option value="Baru">Baru</option><option value="Dibalas">Dibalas</option></select>
+      </div>
+      <div id="pesan-list"></div>`;
+    const load = async () => {
+      $('#pesan-list').innerHTML = '<div class="glass-card p-8 text-center text-sm">Memuat data...</div>';
+      try {
+        const res = await api.queryPesanAdmin({ status, page, pageSize });
+        const pages = Math.max(1, Math.ceil(res.total / pageSize));
+        if (page > pages) { page = pages; return load(); }
+        $('#pesan-meta').textContent = `${res.baruCount} pesan belum dibalas · ${res.total} ditampilkan`;
+        $('#pesan-list').innerHTML = res.rows.length ? `<div class="grid grid-cols-1 xl:grid-cols-2 gap-4">${res.rows.map((m) => {
+          const isMail = m.kontak.includes('@');
+          const waNum = toWa(m.kontak);
+          const reply = isMail ? `mailto:${encodeURIComponent(m.kontak)}?subject=${encodeURIComponent('Balasan USWIM: ' + m.topik)}`
+            : (waNum ? waLink(`Halo ${m.nama}, terima kasih telah menghubungi USWIM terkait "${m.topik}".`, waNum) : '');
+          return `<article class="glass-card p-5">
+            <div class="flex items-start justify-between gap-3 mb-2"><div class="min-w-0"><p class="font-semibold text-ink">${esc(m.nama)}</p><p class="text-xs">${esc(m.kontak)} · ${esc(fmtTanggal(m.created_at, { day: 'numeric', month: 'short', year: 'numeric' }))}</p></div><span class="badge ${m.status === 'Baru' ? 'bg-orange-100 text-orange-700' : 'bg-emerald-100 text-emerald-700'}">${esc(m.status)}</span></div>
+            <p class="text-xs font-semibold text-terracotta mb-1.5">${esc(m.topik)}</p>
+            <p class="text-sm leading-relaxed mb-4 whitespace-pre-line">${esc(m.pesan)}</p>
+            <div class="flex flex-wrap gap-2">${reply ? `<a href="${esc(reply)}" target="_blank" rel="noopener noreferrer" class="btn-mini">${icon(isMail ? 'mail' : 'phone', 'w-4 h-4')} Balas</a>` : ''}
+            ${m.status === 'Baru' ? `<button type="button" data-done="${m.id}" class="btn-mini">${icon('check', 'w-4 h-4')} Tandai Dibalas</button>` : ''}
+            <button type="button" data-del="${m.id}" class="btn-mini danger">${icon('trash', 'w-4 h-4')} Hapus</button></div>
+          </article>`;
+        }).join('')}</div>
+        ${pages > 1 ? `<div class="flex items-center justify-between mt-4 text-xs"><button type="button" data-pg="${page - 1}" class="btn-mini" ${page <= 1 ? 'disabled' : ''}>&larr; Sebelumnya</button><span class="font-semibold text-ink">Halaman ${page} dari ${pages}</span><button type="button" data-pg="${page + 1}" class="btn-mini" ${page >= pages ? 'disabled' : ''}>Berikutnya &rarr;</button></div>` : ''}`
+          : emptyState(status ? 'Tidak ada pesan dengan status tersebut.' : 'Belum ada pesan masuk.');
+      } catch (err) { $('#pesan-list').innerHTML = errorBox(err.message); }
+    };
+    $('#f-pesan').addEventListener('change', (e) => { status = e.target.value; page = 1; load(); });
+    el.addEventListener('click', async (e) => {
+      const pg = e.target.closest('[data-pg]');
+      if (pg && !pg.disabled) { page = Number(pg.dataset.pg); load(); return; }
+      const done = e.target.closest('[data-done]'); const del = e.target.closest('[data-del]');
+      try {
+        if (done) { await api.update('pesan_kontak', Number(done.dataset.done), { status: 'Dibalas' }); toast('Pesan ditandai sudah dibalas.'); load(); }
+        if (del && await confirmDialog('Hapus pesan ini secara permanen?')) { await api.remove('pesan_kontak', Number(del.dataset.del)); toast('Pesan dihapus.'); load(); }
+      } catch (err) { toast(err.message, 'err'); }
+    });
+    await load();
+  },
+
+  async berita(el) {
+    const all = await api.listBerita({ semua: true });
+    const fields = [
+      { name: 'judul', label: 'Judul Berita', required: true, full: true },
+      { name: 'kategori', label: 'Kategori', type: 'select', options: KATEGORI_BERITA.map((k) => ({ value: k, label: k })) },
+      { name: 'tanggal', label: 'Tanggal', type: 'date', required: true },
+      { name: 'gambar_url', label: 'Gambar Utama', type: 'image' },
+      { name: 'ringkasan', label: 'Ringkasan Singkat', type: 'textarea', rows: 2, required: true },
+      { name: 'isi', label: 'Isi Berita (pisahkan paragraf dengan Enter)', type: 'textarea', rows: 7 },
+      { name: 'terbit', label: 'Terbitkan di website', type: 'checkbox' }
+    ];
+    el.innerHTML = pageHead('Berita & Agenda', `${all.length} berita`, `<button type="button" data-add class="btn-sage">${icon('plus', 'w-4 h-4')} Tambah Berita</button>`) +
+      (all.length ? `<div class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4">${all.map((b) => `
+        <article class="glass-card overflow-hidden flex flex-col">
+          <div class="aspect-[16/9] bg-sand">${b.gambar_url ? `<img src="${esc(mediaUrl(b.gambar_url))}" alt="" class="w-full h-full object-cover" />` : ''}</div>
+          <div class="p-5 flex-1 flex flex-col"><div class="flex items-center justify-between gap-2 mb-1.5"><span class="text-xs font-semibold text-terracotta">${esc(fmtTanggal(b.tanggal))} · ${esc(b.kategori)}</span><span class="badge ${b.terbit ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-600'}">${b.terbit ? 'Terbit' : 'Draf'}</span></div>
+          <h3 class="font-serif font-bold text-ink leading-snug mb-2">${esc(b.judul)}</h3><p class="text-xs flex-1">${esc(b.ringkasan)}</p>
+          <div class="flex gap-2 mt-4"><button type="button" data-edit="${b.id}" class="btn-mini">${icon('edit', 'w-4 h-4')} Edit</button><button type="button" data-del="${b.id}" class="btn-mini danger">${icon('trash', 'w-4 h-4')} Hapus</button></div></div>
+        </article>`).join('')}</div>` : emptyState('Belum ada berita. Klik "Tambah Berita" untuk membuat yang pertama.'));
+    el.addEventListener('click', async (e) => {
+      if (e.target.closest('[data-add]')) openForm({ title: 'Tambah Berita', fields, values: { kategori: KATEGORI_BERITA[0], tanggal: todayLocal(), terbit: true }, onSubmit: async (d) => { await api.insert('berita', d); markPublicDirty(); toast('Berita ditambahkan.'); refreshAdmin(); } });
+      const ed = e.target.closest('[data-edit]');
+      if (ed) { const b = all.find((x) => String(x.id) === ed.dataset.edit); openForm({ title: 'Edit Berita', fields, values: b, onSubmit: async (d) => { await api.update('berita', b.id, d); markPublicDirty(); toast('Berita diperbarui.'); refreshAdmin(); } }); }
+      const del = e.target.closest('[data-del]');
+      if (del && await confirmDialog('Hapus berita ini?')) { try { await api.remove('berita', Number(del.dataset.del)); markPublicDirty(); toast('Berita dihapus.'); refreshAdmin(); } catch (err) { toast(err.message, 'err'); } }
+    });
+  },
+
+  async testimoni(el) {
+    const all = await api.listTestimoni({ semua: true });
+    const fields = [
+      { name: 'nama', label: 'Nama', required: true },
+      { name: 'keterangan', label: 'Keterangan (mis. Alumni Teknik Informatika)', required: true },
+      { name: 'foto_url', label: 'Foto Profil', type: 'image' },
+      { name: 'kutipan', label: 'Kutipan Testimoni', type: 'textarea', rows: 4, required: true },
+      { name: 'tampil', label: 'Tampilkan di website', type: 'checkbox' }
+    ];
+    el.innerHTML = pageHead('Testimoni Alumni', `${all.length} testimoni`, `<button type="button" data-add class="btn-sage">${icon('plus', 'w-4 h-4')} Tambah Testimoni</button>`) +
+      (all.length ? `<div class="grid grid-cols-1 xl:grid-cols-2 gap-4">${all.map((t) => `
+        <article class="glass-card p-5 flex gap-4">
+          ${t.foto_url ? `<img src="${esc(mediaUrl(t.foto_url))}" alt="" class="w-20 h-20 rounded-xl object-cover shrink-0" />` : `<div class="w-20 h-20 rounded-xl bg-sand shrink-0"></div>`}
+          <div class="flex-1 min-w-0"><div class="flex items-center justify-between gap-2"><p class="font-serif font-bold text-terracotta">${esc(t.nama)}</p><span class="badge ${t.tampil ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-600'}">${t.tampil ? 'Tampil' : 'Disembunyikan'}</span></div>
+          <p class="text-[11px] uppercase tracking-wider font-semibold mb-1.5">${esc(t.keterangan)}</p><p class="text-sm leading-relaxed">"${esc(t.kutipan)}"</p>
+          <div class="flex gap-2 mt-3"><button type="button" data-edit="${t.id}" class="btn-mini">${icon('edit', 'w-4 h-4')} Edit</button><button type="button" data-del="${t.id}" class="btn-mini danger">${icon('trash', 'w-4 h-4')} Hapus</button></div></div>
+        </article>`).join('')}</div>` : emptyState('Belum ada testimoni.'));
+    el.addEventListener('click', async (e) => {
+      if (e.target.closest('[data-add]')) openForm({ title: 'Tambah Testimoni', fields, values: { tampil: true }, onSubmit: async (d) => { await api.insert('testimoni', d); markPublicDirty(); toast('Testimoni ditambahkan.'); refreshAdmin(); } });
+      const ed = e.target.closest('[data-edit]');
+      if (ed) { const t = all.find((x) => String(x.id) === ed.dataset.edit); openForm({ title: 'Edit Testimoni', fields, values: t, onSubmit: async (d) => { await api.update('testimoni', t.id, d); markPublicDirty(); toast('Testimoni diperbarui.'); refreshAdmin(); } }); }
+      const del = e.target.closest('[data-del]');
+      if (del && await confirmDialog('Hapus testimoni ini?')) { try { await api.remove('testimoni', Number(del.dataset.del)); markPublicDirty(); toast('Testimoni dihapus.'); refreshAdmin(); } catch (err) { toast(err.message, 'err'); } }
+    });
+  },
+
+  async akademik(el) {
+    const fak = state.fakultas, prodi = state.prodiAll;
+    const fakFields = [
+      { name: 'nama', label: 'Nama Fakultas', required: true, full: true },
+      { name: 'urutan', label: 'Urutan Tampil', type: 'number', numeric: true, required: true, defaultVal: 0 },
+      { name: 'deskripsi', label: 'Deskripsi', type: 'textarea', rows: 3 }
+    ];
+    const prodiFields = [
+      { name: 'nama', label: 'Nama Program Studi', required: true },
+      { name: 'fakultas_id', label: 'Fakultas', type: 'select', numeric: true, required: true, options: [{ value: '', label: 'Pilih fakultas' }, ...fak.map((f) => ({ value: f.id, label: f.nama }))] },
+      { name: 'jenjang', label: 'Jenjang', type: 'select', options: ['D3', 'S1', 'S2'].map((j) => ({ value: j, label: j })) },
+      { name: 'akreditasi', label: 'Akreditasi', placeholder: 'mis. Baik / Baik Sekali' },
+      { name: 'deskripsi', label: 'Deskripsi Singkat', type: 'textarea', rows: 3 },
+      { name: 'aktif', label: 'Prodi aktif (tampil di website & formulir PMB)', type: 'checkbox' }
+    ];
+    el.innerHTML = `
+      <div class="glass-card p-5 sm:p-6 mb-6">${pageHead('Fakultas', `${fak.length} fakultas`, `<button type="button" data-add-fak class="btn-sage">${icon('plus', 'w-4 h-4')} Tambah Fakultas</button>`)}
+        ${fak.length ? `<div class="overflow-x-auto"><table class="data-table"><thead><tr><th>Urutan</th><th>Nama Fakultas</th><th>Jumlah Prodi</th><th></th></tr></thead><tbody>${fak.map((f) => `<tr><td>${f.urutan ?? '-'}</td><td class="font-semibold">${esc(f.nama)}</td><td>${prodi.filter((p) => p.fakultas_id === f.id).length}</td><td class="whitespace-nowrap text-right"><button type="button" data-edit-fak="${f.id}" class="btn-mini">${icon('edit', 'w-4 h-4')}</button> <button type="button" data-del-fak="${f.id}" class="btn-mini danger">${icon('trash', 'w-4 h-4')}</button></td></tr>`).join('')}</tbody></table></div>` : '<p class="text-sm">Belum ada fakultas.</p>'}
+      </div>
+      <div class="glass-card p-5 sm:p-6">${pageHead('Program Studi', `${prodi.length} program studi`, `<button type="button" data-add-prodi class="btn-sage">${icon('plus', 'w-4 h-4')} Tambah Prodi</button>`)}
+        ${prodi.length ? `<div class="overflow-x-auto"><table class="data-table"><thead><tr><th>Program Studi</th><th>Fakultas</th><th>Jenjang</th><th>Akreditasi</th><th>Status</th><th></th></tr></thead><tbody>${prodi.map((p) => `<tr><td class="font-semibold">${esc(p.nama)}</td><td>${esc(fakultasName(p.fakultas_id))}</td><td>${esc(p.jenjang)}</td><td>${esc(p.akreditasi || '-')}</td><td><span class="badge ${p.aktif ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-600'}">${p.aktif ? 'Aktif' : 'Nonaktif'}</span></td><td class="whitespace-nowrap text-right"><button type="button" data-edit-prodi="${p.id}" class="btn-mini">${icon('edit', 'w-4 h-4')}</button> <button type="button" data-del-prodi="${p.id}" class="btn-mini danger">${icon('trash', 'w-4 h-4')}</button></td></tr>`).join('')}</tbody></table></div>` : '<p class="text-sm">Belum ada program studi.</p>'}
+      </div>`;
+    el.addEventListener('click', async (e) => {
+      const t = (a) => e.target.closest(`[${a}]`);
+      try {
+        if (t('data-add-fak')) openForm({ title: 'Tambah Fakultas', fields: fakFields, values: { urutan: fak.length + 1 }, onSubmit: async (d) => { await api.insert('fakultas', d); markPublicDirty(); toast('Fakultas ditambahkan.'); refreshAdmin(); } });
+        if (t('data-edit-fak')) { const f = fak.find((x) => String(x.id) === t('data-edit-fak').dataset.editFak); openForm({ title: 'Edit Fakultas', fields: fakFields, values: f, onSubmit: async (d) => { await api.update('fakultas', f.id, d); markPublicDirty(); toast('Fakultas diperbarui.'); refreshAdmin(); } }); }
+        if (t('data-del-fak')) {
+          const id = Number(t('data-del-fak').dataset.delFak);
+          if (prodi.some((p) => p.fakultas_id === id)) { toast('Hapus atau pindahkan dulu prodi di fakultas ini.', 'err'); return; }
+          if (await confirmDialog('Hapus fakultas ini?')) { await api.remove('fakultas', id); markPublicDirty(); toast('Fakultas dihapus.'); refreshAdmin(); }
+        }
+        if (t('data-add-prodi')) openForm({ title: 'Tambah Program Studi', fields: prodiFields, values: { jenjang: 'S1', aktif: true }, onSubmit: async (d) => { await api.insert('prodi', d); markPublicDirty(); toast('Program studi ditambahkan.'); refreshAdmin(); } });
+        if (t('data-edit-prodi')) { const p = prodi.find((x) => String(x.id) === t('data-edit-prodi').dataset.editProdi); openForm({ title: 'Edit Program Studi', fields: prodiFields, values: p, onSubmit: async (d) => { await api.update('prodi', p.id, d); markPublicDirty(); toast('Program studi diperbarui.'); refreshAdmin(); } }); }
+        if (t('data-del-prodi') && await confirmDialog('Hapus program studi ini? Pilihan prodi pada data pendaftar akan dikosongkan.')) { await api.remove('prodi', Number(t('data-del-prodi').dataset.delProdi)); markPublicDirty(); toast('Program studi dihapus.'); refreshAdmin(); }
+      } catch (err) { toast(err.message, 'err'); }
+    });
+  },
+
+  async pengaturan(el) {
+    const s = await api.getPengaturan();
+    const fields = [
+      { name: 'no_wa_pmb', label: 'No. WhatsApp Admisi PMB', placeholder: '628xxxxxxxxxx', required: true },
+      { name: 'youtube_url', label: 'Link Video Profil YouTube', placeholder: 'https://youtube.com/watch?v=...' },
+      { name: 'telepon', label: 'Telepon Kampus' },
+      { name: 'email', label: 'Email Resmi', type: 'email' },
+      { name: 'alamat', label: 'Alamat Kampus', type: 'textarea', rows: 2 },
+      { name: 'tgl_buka', label: 'Tanggal Buka Pendaftaran', type: 'date' },
+      { name: 'tgl_tutup', label: 'Tanggal Tutup Pendaftaran', type: 'date' },
+      { name: 'tgl_pengumuman', label: 'Tanggal Pengumuman Hasil', type: 'date' },
+      { name: 'pmb_dibuka', label: 'Formulir Pendaftaran PMB dibuka', type: 'checkbox' }
+    ];
+    el.innerHTML = `<form class="glass-card p-6 sm:p-8 max-w-3xl">${pageHead('Pengaturan Situs', 'Informasi ini tampil di seluruh halaman website publik.')}
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">${fields.map((f) => fieldHtml(f, s[f.name])).join('')}</div>
+      <div class="flex justify-end mt-6"><button type="submit" class="btn-sage">Simpan Pengaturan</button></div></form>`;
+    const form = $('form', el);
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = $('[type="submit"]', form);
+      setBusy(btn, true, 'Menyimpan...');
+      try { await api.updatePengaturan(collectForm(form, fields)); markPublicDirty(); toast('Pengaturan berhasil disimpan.'); }
+      catch (err) { toast(err.message, 'err'); } finally { setBusy(btn, false); }
+    });
+  }
+};
+
+function openPendaftarDetail(p) {
+  if (!p) return;
+  const row = (l, v) => `<div><p class="text-[11px] uppercase tracking-wider font-semibold text-bodyText/70">${l}</p><p class="text-sm font-semibold text-ink break-words">${esc(v || '-')}</p></div>`;
+  const card = openModal(`
+    <div class="p-6 sm:p-7">
+      <div class="flex items-start justify-between gap-3 mb-5"><div><p class="text-xs font-semibold text-terracotta">${esc(p.no_pendaftaran)}</p><h3 class="font-serif text-2xl font-bold text-ink">${esc(p.nama_lengkap)}</h3></div><button type="button" data-close class="icon-btn" aria-label="Tutup">&times;</button></div>
+      <div class="grid grid-cols-2 gap-4 p-4 rounded-2xl bg-white/70 border border-black/5 mb-5">
+        ${row('Email', p.email)}${row('No. WhatsApp', p.no_wa)}${row('Asal Sekolah', p.asal_sekolah)}${row('Jalur', p.jalur)}${row('Prodi Pilihan 1', prodiName(p.prodi_1_id))}${row('Prodi Pilihan 2', p.prodi_2_id ? prodiName(p.prodi_2_id) : '-')}${row('Tanggal Daftar', fmtTanggal(p.created_at))}<div><p class="text-[11px] uppercase tracking-wider font-semibold text-bodyText/70 mb-1">Status</p>${badge(p.status)}</div>
+      </div>
+      <form id="form-status" class="space-y-4">
+        <div><label class="form-label" for="ps_status">Ubah Status</label><select id="ps_status" name="status" class="glass-input">${STATUS.map((s) => `<option ${s === p.status ? 'selected' : ''}>${s}</option>`).join('')}</select></div>
+        <div><label class="form-label" for="ps_catatan">Catatan untuk Pendaftar (tampil di portal)</label><textarea id="ps_catatan" name="catatan_admin" rows="3" class="glass-input">${esc(p.catatan_admin)}</textarea></div>
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <div class="flex flex-wrap gap-2">
+            <a href="${esc(waLink(`Halo ${p.nama_lengkap}, kami dari Panitia PMB USWIM terkait pendaftaran ${p.no_pendaftaran}.`, p.no_wa))}" target="_blank" rel="noopener noreferrer" class="btn-mini">${icon('phone', 'w-4 h-4')} WhatsApp</a>
+            <button type="button" data-reset class="btn-mini">${icon('key', 'w-4 h-4')} Reset Password</button>
+            <button type="button" data-hapus class="btn-mini danger">${icon('trash', 'w-4 h-4')} Hapus</button>
+          </div>
+          <button type="submit" class="btn-sage">Simpan Perubahan</button>
+        </div>
+      </form>
+    </div>`, 'max-w-2xl');
+  $('#form-status', card).addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = $('[type="submit"]', e.target);
+    setBusy(btn, true, 'Menyimpan...');
+    try {
+      await api.update('pendaftar', p.id, { status: e.target.status.value, catatan_admin: e.target.catatan_admin.value.trim() });
+      closeModal(); toast('Status pendaftar diperbarui.'); refreshAdmin();
+    } catch (err) { toast(err.message, 'err'); setBusy(btn, false); }
+  });
+  $('[data-reset]', card).onclick = () => openForm({
+    title: `Reset Password — ${p.no_pendaftaran}`, submitLabel: 'Reset Password',
+    fields: [{ name: 'password', label: 'Password Baru (min. 6 karakter)', required: true, min: 6, full: true }],
+    onSubmit: async (d) => { if (d.password.length < 6) throw new Error('Password minimal 6 karakter.'); await api.resetPasswordPendaftar(p.id, d.password); toast('Password pendaftar berhasil direset.'); }
+  });
+  $('[data-hapus]', card).onclick = async () => {
+    if (!(await confirmDialog(`Hapus data pendaftar ${p.nama_lengkap}? Tindakan ini tidak dapat dibatalkan.`))) return;
+    try { await api.remove('pendaftar', p.id); toast('Data pendaftar dihapus.'); refreshAdmin(); } catch (err) { toast(err.message, 'err'); }
+  };
+}
+
+// ======================================================================
+// PORTAL PENDAFTAR
+// ======================================================================
+const PORTAL_MENUS = [
+  { key: 'status', label: 'Status Pendaftaran', short: 'Status', icon: 'check' },
+  { key: 'data', label: 'Data Saya', short: 'Data Saya', icon: 'user' },
+  { key: 'info', label: 'Info & Jadwal PMB', short: 'Info PMB', icon: 'calendar' }
+];
+async function showPortal(page) {
+  const token = sessionStorage.getItem(TOKEN_KEY);
+  if (!token) { location.hash = '#/login'; return; }
+  try { state.pendaftar = await api.profilPendaftar(token); } catch { state.pendaftar = null; }
+  if (!state.pendaftar) { sessionStorage.removeItem(TOKEN_KEY); toast('Sesi berakhir, silakan masuk kembali.', 'err'); location.hash = '#/login'; return; }
+  if (!PORTAL_PAGES[page]) page = 'status';
+  showView('portal');
+  document.title = 'Portal Pendaftar — USWIM';
+  const content = renderShell($('#view-portal'), {
+    subtitle: 'Portal Pendaftar PMB', menus: PORTAL_MENUS, active: page, base: 'portal', userLabel: `${state.pendaftar.nama_lengkap} · ${state.pendaftar.no_pendaftaran}`,
+    onLogout: async () => { await api.logoutPendaftar(token).catch(() => {}); sessionStorage.removeItem(TOKEN_KEY); state.pendaftar = null; toast('Anda telah keluar.'); location.hash = '#/login'; }
+  });
+  try {
+    await ensureMaster();
+    if (!state.publicLoaded || state.publicDirty) state.settings = await api.getPengaturan();
+    await PORTAL_PAGES[page](content, token);
+  } catch (e) { content.innerHTML = errorBox(e.message); }
+}
+const PORTAL_PAGES = {
+  async status(el) {
+    const p = state.pendaftar;
+    const verified = p.status !== 'Menunggu Verifikasi';
+    const final = p.status === 'Lulus' || p.status === 'Tidak Lulus';
+    const steps = [
+      ['Formulir Terkirim', fmtTanggal(p.created_at), true],
+      ['Verifikasi Panitia', verified ? 'Data telah diverifikasi' : 'Sedang ditinjau panitia PMB', verified],
+      ['Pengumuman Hasil', final ? p.status : `Dijadwalkan ${fmtTanggal(state.settings.tgl_pengumuman)}`, final]
+    ];
+    el.innerHTML = `
+      <div class="glass-card p-6 sm:p-8 mb-5 relative overflow-hidden">
+        <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-gold/20 blur-2xl"></div>
+        <p class="text-sm">Halo, <strong class="text-ink">${esc(p.nama_lengkap)}</strong></p>
+        <p class="text-xs mt-3 uppercase tracking-wider font-semibold">Nomor Pendaftaran</p>
+        <p class="font-serif text-3xl sm:text-4xl font-bold text-ink tracking-wide mb-3">${esc(p.no_pendaftaran)}</p>
+        ${badge(p.status)}
+      </div>
+      ${p.status === 'Lulus' ? `<div class="glass-card p-6 mb-5 border-emerald-200 bg-emerald-50/70"><p class="font-serif text-xl font-bold text-emerald-800 mb-1">Selamat! Anda dinyatakan lulus seleksi.</p><p class="text-sm text-emerald-900/80 mb-4">Silakan hubungi admisi untuk informasi daftar ulang.</p>${waBtnHtml('Hubungi Admisi', `Halo Admin USWIM, saya ${p.nama_lengkap} (${p.no_pendaftaran}) dinyatakan lulus. Bagaimana proses daftar ulang?`, 'btn-sage')}</div>` : ''}
+      <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
+        <div class="glass-card p-6"><h3 class="font-serif font-bold text-ink mb-5">Alur Seleksi</h3>
+          <ol class="space-y-5">${steps.map(([t, d, ok], i) => `<li class="flex gap-4"><span class="w-9 h-9 rounded-full flex items-center justify-center shrink-0 font-bold ${ok ? 'bg-sage text-white' : 'bg-sage/10 text-sage'}">${ok ? icon('check', 'w-4 h-4') : i + 1}</span><div><p class="font-semibold text-ink">${t}</p><p class="text-xs">${esc(d)}</p></div></li>`).join('')}</ol>
+        </div>
+        <div class="glass-card p-6"><h3 class="font-serif font-bold text-ink mb-4">Ringkasan Pendaftaran</h3>
+          <dl class="space-y-3 text-sm">
+            <div class="flex justify-between gap-3"><dt>Prodi Pilihan 1</dt><dd class="font-semibold text-ink text-right">${esc(prodiName(p.prodi_1_id))}</dd></div>
+            <div class="flex justify-between gap-3"><dt>Prodi Pilihan 2</dt><dd class="font-semibold text-ink text-right">${esc(p.prodi_2_id ? prodiName(p.prodi_2_id) : '-')}</dd></div>
+            <div class="flex justify-between gap-3"><dt>Jalur</dt><dd class="font-semibold text-ink">${esc(p.jalur)}</dd></div>
+            <div class="flex justify-between gap-3"><dt>Asal Sekolah</dt><dd class="font-semibold text-ink text-right">${esc(p.asal_sekolah)}</dd></div>
+          </dl>
+          ${p.catatan_admin ? `<div class="mt-5 p-4 rounded-2xl bg-gold/15 border border-gold/30"><p class="text-xs font-bold uppercase tracking-wider text-ink mb-1">Catatan Panitia</p><p class="text-sm text-ink whitespace-pre-line">${esc(p.catatan_admin)}</p></div>` : ''}
+        </div>
+      </div>`;
+  },
+  async data(el, token) {
+    const p = state.pendaftar;
+    const locked = p.status !== 'Menunggu Verifikasi';
+    const aktif = state.prodiAll.filter((x) => x.aktif);
+    const opts = (kosong) => [{ value: '', label: kosong }, ...aktif.map((x) => ({ value: x.id, label: `${x.nama} (${x.jenjang})` }))];
+    const fields = [
+      { name: 'nama_lengkap', label: 'Nama Lengkap', required: true, full: true, disabled: locked },
+      { name: 'email', label: 'Email', type: 'email', required: true, disabled: locked },
+      { name: 'no_wa', label: 'No. WhatsApp', required: true, disabled: locked },
+      { name: 'asal_sekolah', label: 'Asal Sekolah', required: true, full: true, disabled: locked },
+      { name: 'prodi_1_id', label: 'Pilihan Prodi 1', type: 'select', numeric: true, required: true, options: opts('Pilih program studi'), disabled: locked },
+      { name: 'prodi_2_id', label: 'Pilihan Prodi 2', type: 'select', numeric: true, options: opts('Tidak memilih'), disabled: locked },
+      { name: 'jalur', label: 'Jalur Pendaftaran', type: 'select', options: [{ value: 'Reguler', label: 'Reguler' }, { value: 'KIP-Kuliah', label: 'KIP-Kuliah (Beasiswa)' }], disabled: locked, full: true }
+    ];
+    el.innerHTML = `<form class="glass-card p-6 sm:p-8 max-w-3xl">
+      ${locked ? `<div class="mb-5 p-4 rounded-2xl bg-sky-50 border border-sky-100 text-sm text-sky-900">Data Anda sudah diverifikasi panitia sehingga tidak dapat diubah. Hubungi admisi bila ada kesalahan data.</div>` : `<p class="text-sm mb-5">Anda masih dapat memperbarui data selama status <strong class="text-ink">Menunggu Verifikasi</strong>.</p>`}
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">${fields.map((f) => fieldHtml(f, p[f.name])).join('')}</div>
+      ${locked ? '' : '<div class="flex justify-end mt-6"><button type="submit" class="btn-sage">Simpan Perubahan</button></div>'}</form>`;
+    if (locked) return;
+    const form = $('form', el);
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const d = collectForm(form, fields);
+      if (d.prodi_2_id && d.prodi_2_id === d.prodi_1_id) { toast('Pilihan prodi 2 harus berbeda dari pilihan 1.', 'err'); return; }
+      const btn = $('[type="submit"]', form);
+      setBusy(btn, true, 'Menyimpan...');
+      try { state.pendaftar = await api.updatePendaftarSelf(token, d); toast('Data berhasil diperbarui.'); }
+      catch (err) { toast(err.message, 'err'); } finally { setBusy(btn, false); }
+    });
+  },
+  async info(el) {
+    const s = state.settings;
+    const card = (t, v) => `<div class="glass-card p-5"><p class="text-xs uppercase tracking-wider font-semibold mb-1">${t}</p><p class="font-serif text-lg font-bold text-ink">${esc(v)}</p></div>`;
+    el.innerHTML = `
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5">${card('Pendaftaran Dibuka', fmtTanggal(s.tgl_buka))}${card('Pendaftaran Ditutup', fmtTanggal(s.tgl_tutup))}${card('Pengumuman Hasil', fmtTanggal(s.tgl_pengumuman))}</div>
+      <div class="glass-card p-6 max-w-3xl"><h3 class="font-serif font-bold text-ink mb-4">Kontak Admisi USWIM</h3>
+        <div class="space-y-2 text-sm mb-6"><p><strong class="text-ink">Alamat:</strong> ${esc(s.alamat || '-')}</p><p><strong class="text-ink">Telepon:</strong> ${esc(s.telepon || '-')}</p><p><strong class="text-ink">Email:</strong> ${esc(s.email || '-')}</p><p><strong class="text-ink">Jam Layanan:</strong> Senin – Jumat, 08.00 – 16.00 WIT</p></div>
+        <div class="flex flex-wrap gap-3">${waBtnHtml('Chat WhatsApp Admisi', `Halo Admin USWIM, saya ${state.pendaftar.nama_lengkap} (${state.pendaftar.no_pendaftaran}) ingin bertanya.`, 'btn-sage')}<a href="#/fakultas" class="btn-outline">Lihat Program Studi</a></div>
+      </div>`;
+  }
+};
+
+// ======================================================================
+// EVENT GLOBAL
+// ======================================================================
+function bindEvents() {
+  ROOT.addEventListener('scroll', () => $('.site-navbar').classList.toggle('is-scrolled', ROOT.scrollTop > 16), { passive: true });
+  $('#mobile-menu-btn').addEventListener('click', () => $('#mobile-menu').classList.toggle('hidden'));
+  ROOT.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-berita]'); if (b) { openBerita(b.dataset.berita); return; }
+    if (e.target.closest('[data-berita-more]')) { state.beritaAll = !state.beritaAll; renderBerita(); return; }
+    if (e.target.closest('[data-open-video]')) { openVideo(); return; }
+    const tab = e.target.closest('[data-prodi-tab]'); if (tab) { state.prodiFilter = tab.dataset.prodiTab; renderProdi(); return; }
+    const lt = e.target.closest('[data-login-tab]'); if (lt) setLoginTab(lt.dataset.loginTab);
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+  $('#form-kontak').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = e.target; const btn = $('[type="submit"]', f);
+    const d = { nama: f.nama.value.trim(), kontak: f.kontak.value.trim(), topik: f.topik.value, pesan: f.pesan.value.trim() };
+    setBusy(btn, true, 'Mengirim...');
+    try {
+      await api.kirimPesan(d);
+      const fb = $('#kontak-feedback');
+      fb.innerHTML = `<p class="font-serif text-ink font-bold mb-1.5">Pesan Berhasil Terkirim!</p><p class="text-sm leading-relaxed mb-4">Terima kasih, ${esc(d.nama)}. Pesan Anda terkait "${esc(d.topik)}" sudah kami terima dan akan dibalas melalui ${esc(d.kontak)}.</p>${waBtnHtml('Lanjutkan via WhatsApp', `Halo Admin USWIM Nabire, saya ${d.nama} (${d.kontak}).\nKeperluan: ${d.topik}\n\n${d.pesan}`, 'btn-gold', { fallbackHref: '' })}`;
+      fb.classList.remove('hidden');
+      f.reset();
+    } catch (err) { toast('Gagal mengirim pesan: ' + err.message, 'err'); } finally { setBusy(btn, false); }
+  });
+
+  $('#form-daftar').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = e.target; const btn = $('[type="submit"]', f);
+    const d = Object.fromEntries(new FormData(f));
+    if (d.password.length < 6) return toast('Password minimal 6 karakter.', 'err');
+    if (d.password !== d.password2) return toast('Konfirmasi password tidak sama.', 'err');
+    if (d.prodi_2_id && d.prodi_2_id === d.prodi_1_id) return toast('Pilihan prodi 2 harus berbeda dari pilihan 1.', 'err');
+    delete d.password2;
+    Object.keys(d).forEach((k) => { if (typeof d[k] === 'string' && k !== 'password') d[k] = d[k].trim(); });
+    setBusy(btn, true, 'Mengirim pendaftaran...');
+    try {
+      const no = await api.daftarPMB(d);
+      f.reset(); f.classList.add('hidden');
+      const ok = $('#daftar-sukses');
+      ok.innerHTML = `<div class="w-16 h-16 rounded-full bg-sage text-white flex items-center justify-center mx-auto mb-4">${icon('check', 'w-8 h-8')}</div>
+        <p class="font-serif text-ink text-2xl font-bold mb-2">Pendaftaran Berhasil!</p>
+        <p class="text-sm mb-4">Simpan nomor pendaftaran berikut untuk masuk ke Portal Pendaftar:</p>
+        <p class="font-serif text-3xl font-bold text-ink tracking-wider bg-white rounded-xl py-4 mb-6 border border-[#E5DEC9]">${esc(no)}</p>
+        <div class="flex flex-wrap justify-center gap-3"><a href="#/login" data-prefill="${esc(no)}" class="btn-sage">Masuk Portal Pendaftar</a>${waBtnHtml('Konfirmasi via WhatsApp', `Halo Admin USWIM, saya baru mendaftar PMB dengan nomor ${no}.`, 'btn-gold', { fallbackHref: '#/kontak', fallbackLabel: 'Hubungi Admisi' })}</div>
+        <button type="button" data-daftar-lagi class="mt-5 text-xs font-semibold text-bodyText hover:text-ink underline">Daftarkan calon mahasiswa lain</button>`;
+      ok.classList.remove('hidden');
+      $('[data-prefill]', ok).addEventListener('click', () => { setTimeout(() => { $('#lp_no').value = no; $('#lp_pw').focus(); }, 50); });
+      $('[data-daftar-lagi]', ok).addEventListener('click', () => { ok.classList.add('hidden'); renderDaftarForm(); });
+      ROOT.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err) { toast(err.message, 'err'); } finally { setBusy(btn, false); }
+  });
+
+  $('#form-login-pendaftar').addEventListener('submit', (e) => { e.preventDefault(); doLoginPendaftar(e.target.no.value, e.target.password.value, $('[type="submit"]', e.target)); });
+  $('#form-login-admin').addEventListener('submit', (e) => { e.preventDefault(); doLoginAdmin(e.target.email.value, e.target.password.value, $('[type="submit"]', e.target)); });
+}
+
+// ======================================================================
+// ELEMEN KHUSUS MODE PREVIEW (tidak dirender sama sekali saat IS_PREVIEW = false)
+// ======================================================================
+function setupPreviewUI() {
+  if (!IS_PREVIEW) return;
+  const badgeEl = document.createElement('div');
+  badgeEl.className = 'preview-badge';
+  badgeEl.innerHTML = '<span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span> Mode Preview Aktif · data lokal (tidak tersimpan)';
+  ROOT.appendChild(badgeEl);
+  const box = $('#preview-quick-login');
+  box.innerHTML = `<div class="mt-6 p-4 rounded-2xl bg-amber-50/80 border border-amber-200">
+    <p class="text-xs font-bold text-amber-900 mb-3">Mode Preview — Quick Login</p>
+    <div class="grid grid-cols-2 gap-2">
+      <button type="button" data-quick="admin" class="py-2.5 rounded-xl text-xs font-bold bg-white border border-amber-200 text-amber-900 hover:bg-amber-100 transition">Masuk sebagai Admin</button>
+      <button type="button" data-quick="pendaftar" class="py-2.5 rounded-xl text-xs font-bold bg-white border border-amber-200 text-amber-900 hover:bg-amber-100 transition">Masuk sebagai Pendaftar</button>
+    </div></div>`;
+  $('[data-quick="admin"]', box).onclick = (e) => doLoginAdmin(PREVIEW_ADMIN.email, PREVIEW_ADMIN.password, e.currentTarget);
+  $('[data-quick="pendaftar"]', box).onclick = (e) => doLoginPendaftar(PREVIEW_PENDAFTAR.no, PREVIEW_PENDAFTAR.password, e.currentTarget);
+}
+
+// ======================================================================
+// PWA 1 FILE (manifest Data URI + Service Worker dari Blob)
+// ======================================================================
+function setupPWA() {
+  const iconUrl = new URL(mediaUrl('logo-uswim.png'), location.href).href;
+  const manifest = {
+    name: 'USWIM — Universitas Satya Wiyata Mandala', short_name: 'USWIM', description: 'Portal kampus & PMB online USWIM Nabire',
+    start_url: location.href.split('#')[0], scope: location.origin + '/', display: 'standalone',
+    background_color: '#F7F4EC', theme_color: '#657872',
+    icons: [{ src: iconUrl, sizes: 'any', type: 'image/png', purpose: 'any' }]
+  };
+  let link = document.querySelector('link[rel="manifest"]');
+  if (!link) { link = document.createElement('link'); link.rel = 'manifest'; document.head.appendChild(link); }
+  link.href = 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(manifest));
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) return;
+  const swCode = `
+    const CACHE = 'uswim-v1';
+    self.addEventListener('install', () => self.skipWaiting());
+    self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
+    self.addEventListener('fetch', (e) => {
+      const url = e.request.url;
+      if (e.request.method !== 'GET' || url.includes('/rest/v1/') || url.includes('/auth/v1/') || url.includes('/rpc/')) return;
+      e.respondWith(fetch(e.request).then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+        return res;
+      }).catch(() => caches.match(e.request)));
+    });`;
+  const swUrl = URL.createObjectURL(new Blob([swCode], { type: 'text/javascript' }));
+  navigator.serviceWorker.register(swUrl).catch((err) => console.info('[USWIM PWA] Browser menolak Service Worker berbasis Blob:', err.message));
+}
+
+// ======================================================================
+// INISIALISASI
+// ======================================================================
+(function init() {
+  if (!IS_PREVIEW && !HAS_SUPABASE_CONFIG) {
+    ROOT.innerHTML = `<div class="min-h-full flex items-center justify-center p-6"><div class="max-w-md text-center bg-white rounded-2xl p-8 shadow"><p class="font-serif text-2xl font-bold text-ink mb-2">Konfigurasi Supabase belum diisi</p><p class="text-sm">Isi <code>SUPABASE_URL</code> dan <code>SUPABASE_ANON_KEY</code> di bagian KONFIGURASI APLIKASI, atau ubah <code>IS_PREVIEW</code> menjadi <code>true</code> untuk uji coba.</p></div></div>`;
+    return;
+  }
+  document.documentElement.style.overflow = 'hidden';
+  document.body.style.overflow = 'hidden';
+  $('#tahun-ini').textContent = new Date().getFullYear();
+  applyMedia();
+  bindEvents();
+  setupPreviewUI();
+  observeReveal();
+  setupPWA();
+  window.addEventListener('hashchange', router);
+  router();
+})();
+</script>
+<!-- ================================================================
+     SELESAI SALIN KE WIDGET BLOGGER (sampai baris ini)
+     ================================================================ -->
+</body>
+</html>
