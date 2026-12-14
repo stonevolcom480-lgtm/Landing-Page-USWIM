@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Landing Page USWIM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stonevolcom480-lgtm/Landing-Page-USWIM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/stonevolcom480-lgtm/Landing-Page-USWIM/issues"
+  },
+  "homepage": "https://github.com/stonevolcom480-lgtm/Landing-Page-USWIM#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
